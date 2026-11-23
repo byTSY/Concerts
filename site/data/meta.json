@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-16T13:34+00:00",
+ "generated_at": "2026-11-23T15:53+00:00",
  "sources": {
-  "Ticketmaster": "1512 événements",
+  "Ticketmaster": "1492 événements",
   "Bandsintown": "ignorée (identifiant absent)",
-  "Que faire à Paris": "725 événements",
-  "Offi": "2898 événements",
-  "Dice": "625 événements",
-  "Sites des salles": "19 événements"
+  "Que faire à Paris": "687 événements",
+  "Offi": "2669 événements",
+  "Dice": "634 événements",
+  "Sites des salles": "20 événements"
  },
  "counts": {
-  "concerts": 4515,
-  "new_announcements": 432
+  "concerts": 4325,
+  "new_announcements": 377
  },
  "initial": false
 }
