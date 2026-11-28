@@ -47980,5 +47980,525 @@
   "link": "https://www.deezer.com/artist/140800672",
   "picture": "https://cdn-images.dzcdn.net/images/artist/ba4704855cdc5ead8ef7e4acf5c1a666/250x250-000000-80-0-0.jpg",
   "fans": 1921
+ },
+ "lorde": {
+  "id": "4448485",
+  "name": "Lorde",
+  "link": "https://www.deezer.com/artist/4448485",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/a0d7a8d43d6d5736529374fabd9336a2/250x250-000000-80-0-0.jpg",
+  "fans": 2096765
+ },
+ "evanescence": {
+  "id": "98",
+  "name": "Evanescence",
+  "link": "https://www.deezer.com/artist/98",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/0c993f8104879b99b1a952005a8c2426/250x250-000000-80-0-0.jpg",
+  "fans": 3798188
+ },
+ "snoh aalegra": {
+  "id": "6068162",
+  "name": "Snoh Aalegra",
+  "link": "https://www.deezer.com/artist/6068162",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/3a56fb552f2e622db9a35ed8274f6f08/250x250-000000-80-0-0.jpg",
+  "fans": 69680
+ },
+ "leon thomas": {
+  "id": "71264",
+  "name": "Leon Thomas",
+  "link": "https://www.deezer.com/artist/71264",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/f725fdb50c1a3e2c221bb84746c139f9/250x250-000000-80-0-0.jpg",
+  "fans": 41292
+ },
+ "last train": {
+  "id": "5080091",
+  "name": "Last Train",
+  "link": "https://www.deezer.com/artist/5080091",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/85b868c4607a8f4815cad6af0acc9eb6/250x250-000000-80-0-0.jpg",
+  "fans": 40644
+ },
+ "irene dresel": {
+  "id": "5853435",
+  "name": "Irène Drésel",
+  "link": "https://www.deezer.com/artist/5853435",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/eca7ba726fab9bef600256074002aa27/250x250-000000-80-0-0.jpg",
+  "fans": 22870
+ },
+ "jim bauer": {
+  "id": "12035356",
+  "name": "Jim Bauer",
+  "link": "https://www.deezer.com/artist/12035356",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/550497b0d061bb1a333d6fb1d01831c4/250x250-000000-80-0-0.jpg",
+  "fans": 4960
+ },
+ "sky ferreira": {
+  "id": "839068",
+  "name": "Sky Ferreira",
+  "link": "https://www.deezer.com/artist/839068",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/b3e1e5fa96a87a484ccbf98a03886381/250x250-000000-80-0-0.jpg",
+  "fans": 69457
+ },
+ "brigitte": {
+  "id": "83110",
+  "name": "Brigitte",
+  "link": "https://www.deezer.com/artist/83110",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/0749066a183e0fb4957c0008e04911f4/250x250-000000-80-0-0.jpg",
+  "fans": 370518
+ },
+ "vitaa": {
+  "id": "11971",
+  "name": "Vitaa",
+  "link": "https://www.deezer.com/artist/11971",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/a3af3c3c1829f7b193a22c9eda5075d5/250x250-000000-80-0-0.jpg",
+  "fans": 1902727
+ },
+ "liora of avalon": null,
+ "leon bridges": {
+  "id": "7420680",
+  "name": "Leon Bridges",
+  "link": "https://www.deezer.com/artist/7420680",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/4d592c0cb6d986e174a48eb5e6904396/250x250-000000-80-0-0.jpg",
+  "fans": 96431
+ },
+ "soothing oasis": {
+  "id": "215892085",
+  "name": "Soothing Oasis",
+  "link": "https://www.deezer.com/artist/215892085",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/b64292258c1e2844dc844e5ae0cc7247/250x250-000000-80-0-0.jpg",
+  "fans": 287
+ },
+ "still corners": {
+  "id": "524675",
+  "name": "Still Corners",
+  "link": "https://www.deezer.com/artist/524675",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/b09621096c0d1b8bbba2a2b56415df41/250x250-000000-80-0-0.jpg",
+  "fans": 31456
+ },
+ "satine": {
+  "id": "192931937",
+  "name": "satine",
+  "link": "https://www.deezer.com/artist/192931937",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/71ad0e6e9de0ea1ca875ad5a5cf4df1e/250x250-000000-80-0-0.jpg",
+  "fans": 13440
+ },
+ "arcane": {
+  "id": "563816",
+  "name": "Arcane",
+  "link": "https://www.deezer.com/artist/563816",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/59e97030824a55b87304485e549a2451/250x250-000000-80-0-0.jpg",
+  "fans": 199696
+ },
+ "djo": {
+  "id": "70227002",
+  "name": "Djo",
+  "link": "https://www.deezer.com/artist/70227002",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/5e6a9578769a59e0a9857b80e626e7d8/250x250-000000-80-0-0.jpg",
+  "fans": 114034
+ },
+ "my chemical romance": {
+  "id": "599",
+  "name": "My Chemical Romance",
+  "link": "https://www.deezer.com/artist/599",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/8c78e78c01bbdc0c80fb4556c762d3bb/250x250-000000-80-0-0.jpg",
+  "fans": 1847645
+ },
+ "sad madona": {
+  "id": "136493312",
+  "name": "Sad Madona",
+  "link": "https://www.deezer.com/artist/136493312",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/89a6916d55660df544548112387a1f6b/250x250-000000-80-0-0.jpg",
+  "fans": 854
+ },
+ "bon iver": {
+  "id": "78668",
+  "name": "Bon Iver",
+  "link": "https://www.deezer.com/artist/78668",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/6edd41ee3cd3005077e07647242fb238/250x250-000000-80-0-0.jpg",
+  "fans": 551391
+ },
+ "maurizio pollini": {
+  "id": "241841",
+  "name": "Maurizio Pollini",
+  "link": "https://www.deezer.com/artist/241841",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/e169320819d7ce1442ca5d5306b94115/250x250-000000-80-0-0.jpg",
+  "fans": 47451
+ },
+ "kvlr": {
+  "id": "277183",
+  "name": "KVLR",
+  "link": "https://www.deezer.com/artist/277183",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/9a51e75574464b0f8dfc79a9b0da9344/250x250-000000-80-0-0.jpg",
+  "fans": 154
+ },
+ "chien noir": {
+  "id": "13217707",
+  "name": "chien noir",
+  "link": "https://www.deezer.com/artist/13217707",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/ae39a6cc9f8d04e938a78990df39eb6c/250x250-000000-80-0-0.jpg",
+  "fans": 8974
+ },
+ "bruno coulais": {
+  "id": "1075",
+  "name": "Bruno Coulais",
+  "link": "https://www.deezer.com/artist/1075",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/0327974b586377706e196200efe312a9/250x250-000000-80-0-0.jpg",
+  "fans": 101105
+ },
+ "joe hisaishi": {
+  "id": "66582",
+  "name": "Joe Hisaishi",
+  "link": "https://www.deezer.com/artist/66582",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/36888ac751dca690993fba08fc7afb5d/250x250-000000-80-0-0.jpg",
+  "fans": 131114
+ },
+ "brainy": {
+  "id": "7207546",
+  "name": "Brainy",
+  "link": "https://www.deezer.com/artist/7207546",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/263b5ab29c8a6dd7784b8a1f69146771/250x250-000000-80-0-0.jpg",
+  "fans": 1040
+ },
+ "khasira": null,
+ "kura": {
+  "id": "385076",
+  "name": "Kura",
+  "link": "https://www.deezer.com/artist/385076",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/32c702e25d8db4293b0277636495ccda/250x250-000000-80-0-0.jpg",
+  "fans": 51903
+ },
+ "anika": {
+  "id": "818389",
+  "name": "Anika",
+  "link": "https://www.deezer.com/artist/818389",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/d6a155c2737ba2a2d80f67881d6d906b/250x250-000000-80-0-0.jpg",
+  "fans": 4578
+ },
+ "kelsey woods": {
+  "id": "14993213",
+  "name": "Kelsey Woods",
+  "link": "https://www.deezer.com/artist/14993213",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/124e299eff998a1b9235d3e1b45b1b97/250x250-000000-80-0-0.jpg",
+  "fans": 367
+ },
+ "moayad aljabal": {
+  "id": "254655642",
+  "name": "Moayad Aljabal",
+  "link": "https://www.deezer.com/artist/254655642",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/26db20cd09ed1819fcdbd93e76c42737/250x250-000000-80-0-0.jpg",
+  "fans": 423
+ },
+ "dimitri vegas": {
+  "id": "471208",
+  "name": "Dimitri Vegas",
+  "link": "https://www.deezer.com/artist/471208",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/bc27fdffb6c00bc280e0500b5171a9e3/250x250-000000-80-0-0.jpg",
+  "fans": 131095
+ },
+ "virgins": {
+  "id": "74806",
+  "name": "The Virgins",
+  "link": "https://www.deezer.com/artist/74806",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/dbbbc2d773e18e98fbb643cc9555196c/250x250-000000-80-0-0.jpg",
+  "fans": 33883
+ },
+ "sina xx": {
+  "id": "64147922",
+  "name": "Sina XX",
+  "link": "https://www.deezer.com/artist/64147922",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/9ef2b6f326955449c76276f945519a21/250x250-000000-80-0-0.jpg",
+  "fans": 390
+ },
+ "voidz": {
+  "id": "4947254",
+  "name": "The Voidz",
+  "link": "https://www.deezer.com/artist/4947254",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/e4f7d9949a634c34110887df80815785/250x250-000000-80-0-0.jpg",
+  "fans": 22387
+ },
+ "venbee": {
+  "id": "165754067",
+  "name": "venbee",
+  "link": "https://www.deezer.com/artist/165754067",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/fc0c438335e0b32fea56fa5bcd0ed914/250x250-000000-80-0-0.jpg",
+  "fans": 4297
+ },
+ "james k": {
+  "id": "320058621",
+  "name": "james K",
+  "link": "https://www.deezer.com/artist/320058621",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/335a6991bc6f3115c4b7ab5094879bec/250x250-000000-80-0-0.jpg",
+  "fans": 1164
+ },
+ "chappell roan": {
+  "id": "12945219",
+  "name": "Chappell Roan",
+  "link": "https://www.deezer.com/artist/12945219",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/14ca3aea25950189f30efe0fa79ac4f9/250x250-000000-80-0-0.jpg",
+  "fans": 325849
+ },
+ "new constellations": {
+  "id": "115439362",
+  "name": "New Constellations",
+  "link": "https://www.deezer.com/artist/115439362",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/221af42e542274facaa51bde718307f6/250x250-000000-80-0-0.jpg",
+  "fans": 2802
+ },
+ "dardust": {
+  "id": "7010575",
+  "name": "Dardust",
+  "link": "https://www.deezer.com/artist/7010575",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/6b208a71d99753faa21c19570e1ea56e/250x250-000000-80-0-0.jpg",
+  "fans": 3279
+ },
+ "dom la nena": {
+  "id": "3987671",
+  "name": "Dom La Nena",
+  "link": "https://www.deezer.com/artist/3987671",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/31fc247e0b67f6d1f68983602f665771/250x250-000000-80-0-0.jpg",
+  "fans": 39383
+ },
+ "demis roussos": {
+  "id": "2420",
+  "name": "Demis Roussos",
+  "link": "https://www.deezer.com/artist/2420",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/06207d8053bb9272734b7dad5b0857ac/250x250-000000-80-0-0.jpg",
+  "fans": 82117
+ },
+ "gerard lenorman": {
+  "id": "4674",
+  "name": "Gérard Lenorman",
+  "link": "https://www.deezer.com/artist/4674",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/511a7bbb379d9cb16fe0d89cf2a4b818/250x250-000000-80-0-0.jpg",
+  "fans": 115712
+ },
+ "nena": {
+  "id": "2211",
+  "name": "Nena",
+  "link": "https://www.deezer.com/artist/2211",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/9d823890b4271cba826fd14bc26db2cb/250x250-000000-80-0-0.jpg",
+  "fans": 125273
+ },
+ "george ezra": {
+  "id": "5241932",
+  "name": "George Ezra",
+  "link": "https://www.deezer.com/artist/5241932",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/2685c0d156a661d3fc28678de3416750/250x250-000000-80-0-0.jpg",
+  "fans": 1290356
+ },
+ "gael faure": {
+  "id": "152615",
+  "name": "Gael Faure",
+  "link": "https://www.deezer.com/artist/152615",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/4651b1a4c8055e5dd85525e10b920c09/250x250-000000-80-0-0.jpg",
+  "fans": 25409
+ },
+ "yseult": {
+  "id": "5883018",
+  "name": "Yseult",
+  "link": "https://www.deezer.com/artist/5883018",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/84e78597787512e5d96c791fa1cb6b10/250x250-000000-80-0-0.jpg",
+  "fans": 219217
+ },
+ "marie flore": {
+  "id": "343829",
+  "name": "Marie-Flore",
+  "link": "https://www.deezer.com/artist/343829",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/81054752562054bfff4479b04188a41c/250x250-000000-80-0-0.jpg",
+  "fans": 30785
+ },
+ "beth ditto": {
+  "id": "1189520",
+  "name": "Beth Ditto",
+  "link": "https://www.deezer.com/artist/1189520",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/5832a4b0e6e07bef95cb8af9e64f4744/250x250-000000-80-0-0.jpg",
+  "fans": 63635
+ },
+ "john denver": {
+  "id": "6464",
+  "name": "John Denver",
+  "link": "https://www.deezer.com/artist/6464",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/34204ff414d76dcb7f973ffdd7944de7/250x250-000000-80-0-0.jpg",
+  "fans": 208597
+ },
+ "pearl jam": {
+  "id": "1319",
+  "name": "Pearl Jam",
+  "link": "https://www.deezer.com/artist/1319",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/3e279f4e0269fdb2733474ddfa074a91/250x250-000000-80-0-0.jpg",
+  "fans": 3558898
+ },
+ "revolver": {
+  "id": "10787",
+  "name": "Revolver",
+  "link": "https://www.deezer.com/artist/10787",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/6b06e89fccc3f8eac7aa0437628cdc88/250x250-000000-80-0-0.jpg",
+  "fans": 59500
+ },
+ "aldous harding": {
+  "id": "6081632",
+  "name": "Aldous Harding",
+  "link": "https://www.deezer.com/artist/6081632",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/fb302832cf1f69b8cf073570ff128890/250x250-000000-80-0-0.jpg",
+  "fans": 23762
+ },
+ "matilda mann": {
+  "id": "49569212",
+  "name": "Matilda Mann",
+  "link": "https://www.deezer.com/artist/49569212",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/1e62bec71b742af4fe31dbe5c87cd816/250x250-000000-80-0-0.jpg",
+  "fans": 6003
+ },
+ "dodie": {
+  "id": "11197248",
+  "name": "dodie",
+  "link": "https://www.deezer.com/artist/11197248",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/6bec8efb4dbb07fd87a37d542f36f639/250x250-000000-80-0-0.jpg",
+  "fans": 34177
+ },
+ "joy oladokun": {
+  "id": "6907889",
+  "name": "Joy Oladokun",
+  "link": "https://www.deezer.com/artist/6907889",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/6526e0618f2793aaab786a2cf663ce9c/250x250-000000-80-0-0.jpg",
+  "fans": 4493
+ },
+ "nepal": {
+  "id": "308440",
+  "name": "Népal",
+  "link": "https://www.deezer.com/artist/308440",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/d985eaeb702a8ddf8ca83f928ed36c0b/250x250-000000-80-0-0.jpg",
+  "fans": 401409
+ },
+ "diva faune": {
+  "id": "1611138",
+  "name": "Diva Faune",
+  "link": "https://www.deezer.com/artist/1611138",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/f42220c0b8f364a32f2591ff87c6fcaf/250x250-000000-80-0-0.jpg",
+  "fans": 12452
+ },
+ "claude nougaro": {
+  "id": "1423",
+  "name": "Claude Nougaro",
+  "link": "https://www.deezer.com/artist/1423",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/1b0089a5410ba85f14a629200fcd92ba/250x250-000000-80-0-0.jpg",
+  "fans": 232169
+ },
+ "chris isaak": {
+  "id": "1040",
+  "name": "Chris Isaak",
+  "link": "https://www.deezer.com/artist/1040",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/95c229dc21e296dcdfb44a9b483e882e/250x250-000000-80-0-0.jpg",
+  "fans": 127990
+ },
+ "sr": {
+  "id": "396751",
+  "name": "SR",
+  "link": "https://www.deezer.com/artist/396751",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/1ac5991f059b66425e81226a1f113bea/250x250-000000-80-0-0.jpg",
+  "fans": 16872
+ },
+ "luke": {
+  "id": "842",
+  "name": "Luke",
+  "link": "https://www.deezer.com/artist/842",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/149f874fad1d9e5679a4dff46b8cb94e/250x250-000000-80-0-0.jpg",
+  "fans": 68695
+ },
+ "pablo bozzi": {
+  "id": "54547092",
+  "name": "Pablo Bozzi",
+  "link": "https://www.deezer.com/artist/54547092",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/59dca65da698fef3d769fd6f4b1ab4b0/250x250-000000-80-0-0.jpg",
+  "fans": 2535
+ },
+ "pbr streetgang": {
+  "id": "793504",
+  "name": "PBR Streetgang",
+  "link": "https://www.deezer.com/artist/793504",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/9638f943ae0a06a797337cf4e891436e/250x250-000000-80-0-0.jpg",
+  "fans": 1331
+ },
+ "tom noble": {
+  "id": "4655969",
+  "name": "Tom Noble",
+  "link": "https://www.deezer.com/artist/4655969",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/81c70e10d441836a19e2cc6314ae398a/250x250-000000-80-0-0.jpg",
+  "fans": 69
+ },
+ "alden tyrell": {
+  "id": "15799",
+  "name": "Alden Tyrell",
+  "link": "https://www.deezer.com/artist/15799",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/153ee02c670a2284f1def861e70284f8/250x250-000000-80-0-0.jpg",
+  "fans": 794
+ },
+ "lebanon hanover": {
+  "id": "4697863",
+  "name": "Lebanon Hanover",
+  "link": "https://www.deezer.com/artist/4697863",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/2e7ddf21118e515e648e7a4df3fd7326/250x250-000000-80-0-0.jpg",
+  "fans": 47643
+ },
+ "blow": {
+  "id": "9905864",
+  "name": "BLOW",
+  "link": "https://www.deezer.com/artist/9905864",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/28ee85a24ace5f915df0e13f2341d925/250x250-000000-80-0-0.jpg",
+  "fans": 10006
+ },
+ "salif keita": {
+  "id": "1399",
+  "name": "Salif Keita",
+  "link": "https://www.deezer.com/artist/1399",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/6c3fc7ccee39a7e74db1461175aef18a/250x250-000000-80-0-0.jpg",
+  "fans": 106208
+ },
+ "sunniai": {
+  "id": "88396892",
+  "name": "Sunniai",
+  "link": "https://www.deezer.com/artist/88396892",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/7c0cdf3bfe51b384da3e3242e2bdf69f/250x250-000000-80-0-0.jpg",
+  "fans": 105
+ },
+ "patsy cline": {
+  "id": "4602",
+  "name": "Patsy Cline",
+  "link": "https://www.deezer.com/artist/4602",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/a3024f1b9f0235d68de05ddc02507e6d/250x250-000000-80-0-0.jpg",
+  "fans": 59640
+ },
+ "half moon run": {
+  "id": "1059333",
+  "name": "Half Moon Run",
+  "link": "https://www.deezer.com/artist/1059333",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/2c75cc7fe76038c4fb6031300b1dc48b/250x250-000000-80-0-0.jpg",
+  "fans": 49987
+ },
+ "tom rosenthal": {
+  "id": "904651",
+  "name": "Tom Rosenthal",
+  "link": "https://www.deezer.com/artist/904651",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/db164ed878db7ddedd7b41a3abe4aaca/250x250-000000-80-0-0.jpg",
+  "fans": 67380
+ },
+ "missio": {
+  "id": "7003937",
+  "name": "MISSIO",
+  "link": "https://www.deezer.com/artist/7003937",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/30fa243d45caa7db5f38b7082ee27b84/250x250-000000-80-0-0.jpg",
+  "fans": 54795
+ },
+ "black pumas": {
+  "id": "14277911",
+  "name": "Black Pumas",
+  "link": "https://www.deezer.com/artist/14277911",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/083d3571cdd05588ea0dc527d4143fce/250x250-000000-80-0-0.jpg",
+  "fans": 108132
+ },
+ "blanche": {
+  "id": "12221636",
+  "name": "Blanche",
+  "link": "https://www.deezer.com/artist/12221636",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/5b62e39068a627f5475895e4b6e3175b/250x250-000000-80-0-0.jpg",
+  "fans": 3328
  }
 }
