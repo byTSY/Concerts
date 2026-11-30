@@ -7,22 +7,22 @@
  {
   "name": "La Maroquinerie",
   "venue_id": null,
-  "total": 129
+  "total": 128
  },
  {
   "name": "Olympia",
   "venue_id": "olympia",
-  "total": 125
+  "total": 126
  },
  {
   "name": "La Cigale",
   "venue_id": "cigale",
-  "total": 110
+  "total": 107
  },
  {
   "name": "Maison de la Radio et de la Musique",
   "venue_id": null,
-  "total": 105
+  "total": 103
  },
  {
   "name": "ZENITH PARIS - LA VILLETTE",
@@ -32,12 +32,12 @@
  {
   "name": "Église de la Madeleine",
   "venue_id": null,
-  "total": 88
+  "total": 86
  },
  {
   "name": "ACCOR ARENA",
   "venue_id": null,
-  "total": 83
+  "total": 84
  },
  {
   "name": "Théâtre des Champs-Élysées",
@@ -47,27 +47,27 @@
  {
   "name": "SALLE PLEYEL",
   "venue_id": null,
-  "total": 70
+  "total": 71
  },
  {
   "name": "38Riv Jazz Club",
   "venue_id": null,
-  "total": 69
+  "total": 67
  },
  {
   "name": "Salle Cortot",
   "venue_id": null,
-  "total": 66
- },
- {
-  "name": "Baiser salé",
-  "venue_id": null,
-  "total": 61
+  "total": 64
  },
  {
   "name": "Le Baiser Salé",
   "venue_id": null,
   "total": 60
+ },
+ {
+  "name": "Baiser salé",
+  "venue_id": null,
+  "total": 59
  },
  {
   "name": "Le Trianon",
@@ -77,12 +77,12 @@
  {
   "name": "Église Saint-Éphrem",
   "venue_id": null,
-  "total": 57
+  "total": 55
  },
  {
   "name": "Élysée Montmartre",
   "venue_id": "elysee-montmartre",
-  "total": 56
+  "total": 55
  },
  {
   "name": "Salle Gaveau",
@@ -92,22 +92,7 @@
  {
   "name": "Le Bataclan",
   "venue_id": null,
-  "total": 53
- },
- {
-  "name": "Sunside",
-  "venue_id": null,
-  "total": 51
- },
- {
-  "name": "Église Saint-Germain-des-Prés",
-  "venue_id": null,
-  "total": 51
- },
- {
-  "name": "Église Saint-Julien-le-Pauvre",
-  "venue_id": null,
-  "total": 51
+  "total": 50
  },
  {
   "name": "Salle des concerts - Cité de la Musique-Philharmonie",
@@ -115,14 +100,19 @@
   "total": 50
  },
  {
-  "name": "New Morning",
-  "venue_id": "new-morning",
-  "total": 48
+  "name": "Sunside",
+  "venue_id": null,
+  "total": 49
  },
  {
-  "name": "Auditorium Patrick Devedjian - La Seine musicale",
+  "name": "Église Saint-Germain-des-Prés",
   "venue_id": null,
-  "total": 47
+  "total": 49
+ },
+ {
+  "name": "Église Saint-Julien-le-Pauvre",
+  "venue_id": null,
+  "total": 48
  },
  {
   "name": "Le Grand Rex",
@@ -130,19 +120,29 @@
   "total": 47
  },
  {
-  "name": "La Boule Noire",
-  "venue_id": "boule-noire",
+  "name": "New Morning",
+  "venue_id": "new-morning",
+  "total": 47
+ },
+ {
+  "name": "Auditorium Patrick Devedjian - La Seine musicale",
+  "venue_id": null,
   "total": 46
  },
  {
-  "name": "38 RIV - Jazz Club & Bar",
-  "venue_id": null,
+  "name": "La Boule Noire",
+  "venue_id": "boule-noire",
   "total": 44
  },
  {
   "name": "Petit Bain",
   "venue_id": null,
-  "total": 44
+  "total": 42
+ },
+ {
+  "name": "38 RIV - Jazz Club & Bar",
+  "venue_id": null,
+  "total": 40
  },
  {
   "name": "PLENITUDE ARENA",
@@ -150,12 +150,7 @@
   "total": 38
  },
  {
-  "name": "LE TRABENDO (Parc de la Villette)",
-  "venue_id": null,
-  "total": 36
- },
- {
-  "name": "Le Son de la Terre",
+  "name": "ALHAMBRA",
   "venue_id": null,
   "total": 36
  },
@@ -165,9 +160,14 @@
   "total": 36
  },
  {
-  "name": "ALHAMBRA",
+  "name": "LE TRABENDO (Parc de la Villette)",
   "venue_id": null,
   "total": 35
+ },
+ {
+  "name": "Le Son de la Terre",
+  "venue_id": null,
+  "total": 34
  },
  {
   "name": "Philharmonie de Paris",
@@ -180,22 +180,17 @@
   "total": 30
  },
  {
-  "name": "Jass Club Paris",
-  "venue_id": null,
-  "total": 29
- },
- {
   "name": "LE BACKSTAGE BY THE MILL",
   "venue_id": null,
   "total": 29
  },
  {
-  "name": "Charlotte Club",
+  "name": "Point Ephémère",
   "venue_id": null,
   "total": 28
  },
  {
-  "name": "Point Ephémère",
+  "name": "Jass Club Paris",
   "venue_id": null,
   "total": 27
  },
@@ -205,7 +200,17 @@
   "total": 27
  },
  {
+  "name": "Salle Pleyel",
+  "venue_id": null,
+  "total": 27
+ },
+ {
   "name": "Café de la Danse",
+  "venue_id": null,
+  "total": 26
+ },
+ {
+  "name": "Charlotte Club",
   "venue_id": null,
   "total": 26
  },
@@ -222,7 +227,7 @@
  {
   "name": "CASINO DE PARIS",
   "venue_id": null,
-  "total": 24
+  "total": 23
  },
  {
   "name": "LA SEINE MUSICALE - GRANDE SEINE",
@@ -230,23 +235,13 @@
   "total": 23
  },
  {
-  "name": "Salle Pleyel",
-  "venue_id": null,
-  "total": 23
- },
- {
-  "name": "La Bellevilloise",
-  "venue_id": "bellevilloise",
-  "total": 22
- },
- {
   "name": "Amphithéâtre - Cité de la Musique-Philharmonie",
   "venue_id": null,
   "total": 21
  },
  {
-  "name": "DOME DE PARIS",
-  "venue_id": null,
+  "name": "Bal chavaux",
+  "venue_id": "bal-chavaux",
   "total": 21
  },
  {
@@ -255,34 +250,39 @@
   "total": 20
  },
  {
-  "name": "Bal chavaux",
-  "venue_id": "bal-chavaux",
-  "total": 20
- },
- {
-  "name": "Caveau de la Huchette",
-  "venue_id": null,
-  "total": 20
- },
- {
-  "name": "Chapelle royale - Château de Versailles",
-  "venue_id": null,
+  "name": "La Bellevilloise",
+  "venue_id": "bellevilloise",
   "total": 20
  },
  {
   "name": "Conservatoire à rayonnement régional de Paris - Ida Rubinstein",
   "venue_id": null,
-  "total": 20
+  "total": 19
  },
  {
-  "name": "LES ETOILES",
+  "name": "DOME DE PARIS",
   "venue_id": null,
-  "total": 20
+  "total": 19
+ },
+ {
+  "name": "PETIT BAIN",
+  "venue_id": null,
+  "total": 19
  },
  {
   "name": "Sunset",
   "venue_id": null,
-  "total": 20
+  "total": 19
+ },
+ {
+  "name": "Caveau de la Huchette",
+  "venue_id": null,
+  "total": 18
+ },
+ {
+  "name": "Chapelle royale - Château de Versailles",
+  "venue_id": null,
+  "total": 18
  },
  {
   "name": "LA MACHINE DU MOULIN ROUGE",
@@ -295,17 +295,12 @@
   "total": 18
  },
  {
-  "name": "PETIT BAIN",
+  "name": "LES ETOILES",
   "venue_id": null,
   "total": 18
  },
  {
   "name": "Palais des Congrès de Paris",
-  "venue_id": null,
-  "total": 18
- },
- {
-  "name": "SALLE GAVEAU",
   "venue_id": null,
   "total": 18
  },
@@ -320,12 +315,7 @@
   "total": 17
  },
  {
-  "name": "Café Laurent",
-  "venue_id": null,
-  "total": 17
- },
- {
-  "name": "Le Bal Blomet",
+  "name": "SALLE GAVEAU",
   "venue_id": null,
   "total": 17
  },
@@ -335,22 +325,12 @@
   "total": 16
  },
  {
-  "name": "Le Zénith Paris – La Villette",
+  "name": "Café Laurent",
   "venue_id": null,
   "total": 16
  },
  {
-  "name": "Péniche Antipode",
-  "venue_id": null,
-  "total": 16
- },
- {
-  "name": "Église Saint-Louis-en-l'Île",
-  "venue_id": null,
-  "total": 16
- },
- {
-  "name": "Église Saint-Pierre de Montmartre",
+  "name": "Le Bal Blomet",
   "venue_id": null,
   "total": 16
  },
@@ -360,24 +340,29 @@
   "total": 16
  },
  {
-  "name": "Le Solo",
+  "name": "Le Zénith Paris – La Villette",
   "venue_id": null,
   "total": 15
  },
  {
-  "name": "Les Trois Baudets",
+  "name": "Péniche Antipode",
   "venue_id": null,
   "total": 15
  },
  {
-  "name": "Théâtre de l'Île Saint-Louis",
+  "name": "Église Saint-Louis-en-l'Île",
   "venue_id": null,
   "total": 15
  },
  {
-  "name": "Théâtre de la Ville – Les Abbesses",
+  "name": "Église Saint-Pierre de Montmartre",
   "venue_id": null,
   "total": 15
+ },
+ {
+  "name": "La Gaité Lyrique",
+  "venue_id": null,
+  "total": 14
  },
  {
   "name": "Le Melville",
@@ -385,7 +370,17 @@
   "total": 14
  },
  {
-  "name": "Supersonic Records",
+  "name": "Le Solo",
+  "venue_id": null,
+  "total": 14
+ },
+ {
+  "name": "Théâtre de l'Île Saint-Louis",
+  "venue_id": null,
+  "total": 14
+ },
+ {
+  "name": "Théâtre de la Ville – Les Abbesses",
   "venue_id": null,
   "total": 14
  },
@@ -395,22 +390,17 @@
   "total": 13
  },
  {
-  "name": "Bridge Club",
-  "venue_id": null,
-  "total": 13
- },
- {
   "name": "Conservatoire Municipal Nadia et Lili Boulanger",
   "venue_id": null,
   "total": 13
  },
  {
-  "name": "La Gaité Lyrique",
+  "name": "Le Mazette",
   "venue_id": null,
   "total": 13
  },
  {
-  "name": "Le Mazette",
+  "name": "Les Trois Baudets",
   "venue_id": null,
   "total": 13
  },
@@ -425,17 +415,12 @@
   "total": 13
  },
  {
+  "name": "Bridge Club",
+  "venue_id": null,
+  "total": 12
+ },
+ {
   "name": "ECUJE",
-  "venue_id": null,
-  "total": 12
- },
- {
-  "name": "L'Accord Parfait",
-  "venue_id": null,
-  "total": 12
- },
- {
-  "name": "Opéra de Massy",
   "venue_id": null,
   "total": 12
  },
@@ -450,24 +435,14 @@
   "total": 12
  },
  {
-  "name": "Studio de l'Ermitage",
-  "venue_id": null,
-  "total": 12
- },
- {
-  "name": "TH DU ROND POINT-SALLE RENAUD BARRAULT",
-  "venue_id": null,
-  "total": 12
- },
- {
   "name": "Théâtre du Châtelet",
   "venue_id": null,
   "total": 12
  },
  {
-  "name": "Badaboum",
+  "name": "Théâtre du Rond-Point",
   "venue_id": null,
-  "total": 11
+  "total": 12
  },
  {
   "name": "Cathédrale Saint-Louis-des-Invalides - Hôtel national des Invalides",
@@ -475,17 +450,12 @@
   "total": 11
  },
  {
-  "name": "La Casbah",
+  "name": "Opéra de Massy",
   "venue_id": null,
   "total": 11
  },
  {
-  "name": "La Java",
-  "venue_id": null,
-  "total": 11
- },
- {
-  "name": "Studio Raspail",
+  "name": "Supersonic Records",
   "venue_id": null,
   "total": 11
  },
@@ -495,22 +465,12 @@
   "total": 11
  },
  {
-  "name": "Église Saint-Merry",
-  "venue_id": null,
-  "total": 11
- },
- {
   "name": "Église Saint-Philippe-du-Roule",
   "venue_id": null,
   "total": 11
  },
  {
-  "name": "CABARET SAUVAGE",
-  "venue_id": null,
-  "total": 10
- },
- {
-  "name": "Communale Saint-Ouen",
+  "name": "L'Accord Parfait",
   "venue_id": null,
   "total": 10
  },
@@ -520,7 +480,17 @@
   "total": 10
  },
  {
-  "name": "Louloute",
+  "name": "La Casbah",
+  "venue_id": null,
+  "total": 10
+ },
+ {
+  "name": "La Dame de Canton",
+  "venue_id": null,
+  "total": 10
+ },
+ {
+  "name": "La Java",
   "venue_id": null,
   "total": 10
  },
@@ -535,9 +505,19 @@
   "total": 10
  },
  {
-  "name": "211",
+  "name": "Stade de France",
   "venue_id": null,
-  "total": 9
+  "total": 10
+ },
+ {
+  "name": "Studio Raspail",
+  "venue_id": null,
+  "total": 10
+ },
+ {
+  "name": "Studio de l'Ermitage",
+  "venue_id": null,
+  "total": 10
  },
  {
   "name": "Auditorium Michel Laclotte - Musée du Louvre",
@@ -545,7 +525,22 @@
   "total": 9
  },
  {
+  "name": "Badaboum",
+  "venue_id": null,
+  "total": 9
+ },
+ {
+  "name": "CABARET SAUVAGE",
+  "venue_id": null,
+  "total": 9
+ },
+ {
   "name": "Collège des Bernardins",
+  "venue_id": null,
+  "total": 9
+ },
+ {
+  "name": "Communale Saint-Ouen",
   "venue_id": null,
   "total": 9
  },
@@ -565,33 +560,23 @@
   "total": 9
  },
  {
+  "name": "Louloute",
+  "venue_id": null,
+  "total": 9
+ },
+ {
   "name": "SEINE MUSICALE - AUDITORIUM P.DEVEDJIAN",
   "venue_id": null,
   "total": 9
  },
  {
-  "name": "Centre Mandapa",
-  "venue_id": null,
-  "total": 8
- },
- {
-  "name": "Conservatoire Municipal Charles Munch",
+  "name": "Cirque électrique",
   "venue_id": null,
   "total": 8
  },
  {
   "name": "Hasard Ludique",
   "venue_id": "hasard-ludique",
-  "total": 8
- },
- {
-  "name": "Institut du monde arabe (IMA)",
-  "venue_id": null,
-  "total": 8
- },
- {
-  "name": "JASS CLUB PARIS",
-  "venue_id": null,
   "total": 8
  },
  {
@@ -605,17 +590,12 @@
   "total": 8
  },
  {
-  "name": "La Dame de Canton",
-  "venue_id": null,
-  "total": 8
- },
- {
   "name": "Le Studio - Philharmonie de Paris",
   "venue_id": null,
   "total": 8
  },
  {
-  "name": "Le Triton",
+  "name": "PopUp!",
   "venue_id": null,
   "total": 8
  },
@@ -630,14 +610,29 @@
   "total": 8
  },
  {
-  "name": "Théâtre de Saint-Quentin-en-Yvelines",
+  "name": "Théâtre de la Ville – Sarah Bernhardt",
   "venue_id": null,
   "total": 8
  },
  {
-  "name": "Théâtre de la Ville – Sarah Bernhardt",
+  "name": "211",
   "venue_id": null,
-  "total": 8
+  "total": 7
+ },
+ {
+  "name": "Accor Arena",
+  "venue_id": null,
+  "total": 7
+ },
+ {
+  "name": "Centre Mandapa",
+  "venue_id": null,
+  "total": 7
+ },
+ {
+  "name": "Conservatoire Municipal Charles Munch",
+  "venue_id": null,
+  "total": 7
  },
  {
   "name": "EMB Sannois",
@@ -650,12 +645,22 @@
   "total": 7
  },
  {
-  "name": "Glazart",
+  "name": "Institut du monde arabe (IMA)",
   "venue_id": null,
   "total": 7
  },
  {
-  "name": "L'ARCHIPEL",
+  "name": "JASS CLUB PARIS",
+  "venue_id": null,
+  "total": 7
+ },
+ {
+  "name": "L'Archipel",
+  "venue_id": null,
+  "total": 7
+ },
+ {
+  "name": "Le Triton",
   "venue_id": null,
   "total": 7
  },
@@ -665,7 +670,7 @@
   "total": 7
  },
  {
-  "name": "PopUp!",
+  "name": "Théâtre de Saint-Quentin-en-Yvelines",
   "venue_id": null,
   "total": 7
  },
@@ -685,9 +690,9 @@
   "total": 7
  },
  {
-  "name": "Accor Arena",
+  "name": "Église Saint-Merry",
   "venue_id": null,
-  "total": 6
+  "total": 7
  },
  {
   "name": "Bibliothèque Valeyre",
@@ -700,17 +705,7 @@
   "total": 6
  },
  {
-  "name": "Cathédrale américaine",
-  "venue_id": null,
-  "total": 6
- },
- {
   "name": "Cirque Electrique",
-  "venue_id": null,
-  "total": 6
- },
- {
-  "name": "Cirque électrique",
   "venue_id": null,
   "total": 6
  },
@@ -720,7 +715,12 @@
   "total": 6
  },
  {
-  "name": "L'Archipel",
+  "name": "Glazart",
+  "venue_id": null,
+  "total": 6
+ },
+ {
+  "name": "L'ARCHIPEL",
   "venue_id": null,
   "total": 6
  },
@@ -730,17 +730,7 @@
   "total": 6
  },
  {
-  "name": "La Felicità",
-  "venue_id": null,
-  "total": 6
- },
- {
   "name": "La Seine Musicale",
-  "venue_id": null,
-  "total": 6
- },
- {
-  "name": "Le Cabaret Sauvage",
   "venue_id": null,
   "total": 6
  },
@@ -750,12 +740,12 @@
   "total": 6
  },
  {
-  "name": "Maison de la musique de Nanterre",
+  "name": "Le Trabendo",
   "venue_id": null,
   "total": 6
  },
  {
-  "name": "Oratoire du Louvre",
+  "name": "Les Disquaires",
   "venue_id": null,
   "total": 6
  },
@@ -775,6 +765,11 @@
   "total": 5
  },
  {
+  "name": "Cathédrale américaine",
+  "venue_id": null,
+  "total": 5
+ },
+ {
   "name": "Conservatoire Municipal W. A. Mozart (Centre)",
   "venue_id": null,
   "total": 5
@@ -786,6 +781,11 @@
  },
  {
   "name": "Eglise Saint Germain des Prés",
+  "venue_id": null,
+  "total": 5
+ },
+ {
+  "name": "Espace Carpeaux",
   "venue_id": null,
   "total": 5
  },
@@ -810,12 +810,17 @@
   "total": 5
  },
  {
-  "name": "Le Trabendo",
+  "name": "La Felicità",
   "venue_id": null,
   "total": 5
  },
  {
-  "name": "Les Disquaires",
+  "name": "Le Cabaret Sauvage",
+  "venue_id": null,
+  "total": 5
+ },
+ {
+  "name": "Maison de la musique de Nanterre",
   "venue_id": null,
   "total": 5
  },
@@ -835,22 +840,12 @@
   "total": 5
  },
  {
-  "name": "POINT EPHEMERE",
+  "name": "Oratoire du Louvre",
   "venue_id": null,
   "total": 5
  },
  {
   "name": "Péniche Marcounet",
-  "venue_id": null,
-  "total": 5
- },
- {
-  "name": "Stade de France",
-  "venue_id": null,
-  "total": 5
- },
- {
-  "name": "Supersonic Club",
   "venue_id": null,
   "total": 5
  },
@@ -870,31 +865,6 @@
   "total": 5
  },
  {
-  "name": "Église Notre-Dame-des-Blancs-Manteaux",
-  "venue_id": null,
-  "total": 5
- },
- {
-  "name": "Église Saint-Eustache",
-  "venue_id": null,
-  "total": 5
- },
- {
-  "name": "Église Saint-Jean-de-Montmartre",
-  "venue_id": null,
-  "total": 5
- },
- {
-  "name": "Église Saint-Roch",
-  "venue_id": null,
-  "total": 5
- },
- {
-  "name": "Église réformée de Port-Royal",
-  "venue_id": null,
-  "total": 5
- },
- {
   "name": "Atelier du Plateau",
   "venue_id": null,
   "total": 4
@@ -906,11 +876,6 @@
  },
  {
   "name": "Bibliothèque musicale La Grange-Fleuret",
-  "venue_id": null,
-  "total": 4
- },
- {
-  "name": "Cabaret Sauvage",
   "venue_id": null,
   "total": 4
  },
@@ -980,6 +945,11 @@
   "total": 4
  },
  {
+  "name": "La Petite Halle",
+  "venue_id": null,
+  "total": 4
+ },
+ {
   "name": "La Scala Paris",
   "venue_id": null,
   "total": 4
@@ -995,17 +965,17 @@
   "total": 4
  },
  {
-  "name": "Le POPUP du Label",
-  "venue_id": null,
-  "total": 4
- },
- {
   "name": "Les Gémeaux",
   "venue_id": null,
   "total": 4
  },
  {
   "name": "MPAA/Saint-Germain - Maison des Pratiques Artistiques Amateurs",
+  "venue_id": null,
+  "total": 4
+ },
+ {
+  "name": "Médiathèque musicale de Paris – Christiane Eda-Pierre",
   "venue_id": null,
   "total": 4
  },
@@ -1020,7 +990,12 @@
   "total": 4
  },
  {
-  "name": "SAINTE-CHAPELLE",
+  "name": "POINT EPHEMERE",
+  "venue_id": null,
+  "total": 4
+ },
+ {
+  "name": "Supersonic Club",
   "venue_id": null,
   "total": 4
  },
@@ -1035,12 +1010,17 @@
   "total": 4
  },
  {
-  "name": "Théâtre Mandapa",
+  "name": "Tour Eiffel",
   "venue_id": null,
   "total": 4
  },
  {
-  "name": "Tour Eiffel",
+  "name": "Église Notre-Dame-des-Blancs-Manteaux",
+  "venue_id": null,
+  "total": 4
+ },
+ {
+  "name": "Église Saint-Eustache",
   "venue_id": null,
   "total": 4
  },
@@ -1065,12 +1045,12 @@
   "total": 4
  },
  {
-  "name": "Église luthérienne Saint-Marcel",
+  "name": "Église luthérienne du Bon-Secours",
   "venue_id": null,
   "total": 4
  },
  {
-  "name": "Église luthérienne du Bon-Secours",
+  "name": "Église réformée de Port-Royal",
   "venue_id": null,
   "total": 4
  },
@@ -1090,17 +1070,17 @@
   "total": 3
  },
  {
-  "name": "Bibliothèque François Villon",
-  "venue_id": null,
-  "total": 3
- },
- {
   "name": "Bibliothèque Hergé",
   "venue_id": null,
   "total": 3
  },
  {
   "name": "Bibliothèque historique de la Ville de Paris (BHVP)",
+  "venue_id": null,
+  "total": 3
+ },
+ {
+  "name": "Bizz'Art",
   "venue_id": null,
   "total": 3
  },
@@ -1115,12 +1095,12 @@
   "total": 3
  },
  {
-  "name": "Conservatoire Municipal Claude Debussy - site Courcelles",
+  "name": "Cabaret Sauvage",
   "venue_id": null,
   "total": 3
  },
  {
-  "name": "Conservatoire Municipal Darius Milhaud",
+  "name": "Conservatoire Municipal Claude Debussy - site Courcelles",
   "venue_id": null,
   "total": 3
  },
@@ -1131,11 +1111,6 @@
  },
  {
   "name": "Conservatoire Rachmaninoff",
-  "venue_id": null,
-  "total": 3
- },
- {
-  "name": "Duc des Lombards",
   "venue_id": null,
   "total": 3
  },
@@ -1160,11 +1135,6 @@
   "total": 3
  },
  {
-  "name": "Espace Carpeaux",
-  "venue_id": null,
-  "total": 3
- },
- {
   "name": "Hôpital Bretonneau",
   "venue_id": null,
   "total": 3
@@ -1185,17 +1155,22 @@
   "total": 3
  },
  {
-  "name": "La Petite Halle",
-  "venue_id": null,
-  "total": 3
- },
- {
   "name": "La Station — Gare des Mines",
   "venue_id": null,
   "total": 3
  },
  {
+  "name": "Le Centquatre (104)",
+  "venue_id": null,
+  "total": 3
+ },
+ {
   "name": "Le Dôme de Paris - Palais des Sports",
+  "venue_id": null,
+  "total": 3
+ },
+ {
+  "name": "Le POPUP du Label",
   "venue_id": null,
   "total": 3
  },
@@ -1220,16 +1195,6 @@
   "total": 3
  },
  {
-  "name": "Médiathèque Marguerite Duras",
-  "venue_id": null,
-  "total": 3
- },
- {
-  "name": "Médiathèque musicale de Paris – Christiane Eda-Pierre",
-  "venue_id": null,
-  "total": 3
- },
- {
   "name": "Nef - Grand Palais",
   "venue_id": null,
   "total": 3
@@ -1245,6 +1210,11 @@
   "total": 3
  },
  {
+  "name": "Péniche Anako",
+  "venue_id": null,
+  "total": 3
+ },
+ {
   "name": "Studio L'Accord Parfait",
   "venue_id": null,
   "total": 3
@@ -1255,17 +1225,17 @@
   "total": 3
  },
  {
-  "name": "Temple de l'Annonciation",
-  "venue_id": null,
-  "total": 3
- },
- {
   "name": "Théâtre Jacques Carat",
   "venue_id": null,
   "total": 3
  },
  {
   "name": "Théâtre Le Ranelagh",
+  "venue_id": null,
+  "total": 3
+ },
+ {
+  "name": "Théâtre Mandapa",
   "venue_id": null,
   "total": 3
  },
@@ -1305,7 +1275,7 @@
   "total": 3
  },
  {
-  "name": "Église Saint-Thomas-d'Aquin",
+  "name": "Église Saint-Jean-de-Montmartre",
   "venue_id": null,
   "total": 3
  },
@@ -1315,7 +1285,7 @@
   "total": 3
  },
  {
-  "name": "Église luthérienne Saint-Pierre",
+  "name": "Église luthérienne Saint-Marcel",
   "venue_id": null,
   "total": 3
  },
@@ -1325,22 +1295,7 @@
   "total": 3
  },
  {
-  "name": "église Ste Marie des Batignolles",
-  "venue_id": null,
-  "total": 3
- },
- {
-  "name": "Amphithéâtre Olivier Messiaen - Opéra Bastille",
-  "venue_id": null,
-  "total": 2
- },
- {
   "name": "Archives nationales",
-  "venue_id": null,
-  "total": 2
- },
- {
-  "name": "Atelier du Verbe",
   "venue_id": null,
   "total": 2
  },
@@ -1355,17 +1310,7 @@
   "total": 2
  },
  {
-  "name": "Bibliothèque Robert Sabatier",
-  "venue_id": null,
-  "total": 2
- },
- {
   "name": "Bibliothèque publique d'information",
-  "venue_id": null,
-  "total": 2
- },
- {
-  "name": "Bizz'Art",
   "venue_id": null,
   "total": 2
  },
@@ -1385,6 +1330,11 @@
   "total": 2
  },
  {
+  "name": "Conservatoire Municipal Darius Milhaud",
+  "venue_id": null,
+  "total": 2
+ },
+ {
   "name": "Conservatoire Municipal Erik Satie",
   "venue_id": null,
   "total": 2
@@ -1395,12 +1345,7 @@
   "total": 2
  },
  {
-  "name": "Couvent de l'Annonciation",
-  "venue_id": null,
-  "total": 2
- },
- {
-  "name": "Couvent des Dominicains",
+  "name": "Duc des Lombards",
   "venue_id": null,
   "total": 2
  },
@@ -1430,7 +1375,7 @@
   "total": 2
  },
  {
-  "name": "Fondation de l'Allemagne – Maison Heinrich Heine - Cité Internationale Universitaire de Paris",
+  "name": "FGO Barbara",
   "venue_id": null,
   "total": 2
  },
@@ -1446,11 +1391,6 @@
  },
  {
   "name": "Grand Palais",
-  "venue_id": null,
-  "total": 2
- },
- {
-  "name": "Grande Halle de la Villette",
   "venue_id": null,
   "total": 2
  },
@@ -1475,11 +1415,6 @@
   "total": 2
  },
  {
-  "name": "L'Alhambra",
-  "venue_id": null,
-  "total": 2
- },
- {
   "name": "L'Archipel - Salle Bleue",
   "venue_id": null,
   "total": 2
@@ -1490,17 +1425,7 @@
   "total": 2
  },
  {
-  "name": "L'Azimut - Théâtre Firmin-Gémier / Patrick Devedjian",
-  "venue_id": null,
-  "total": 2
- },
- {
   "name": "L'EMBARCADERE",
-  "venue_id": null,
-  "total": 2
- },
- {
-  "name": "L'Institut du Monde Arabe",
   "venue_id": null,
   "total": 2
  },
@@ -1520,12 +1445,12 @@
   "total": 2
  },
  {
-  "name": "Le Cancan Pigalle",
+  "name": "Le Café de la Danse",
   "venue_id": null,
   "total": 2
  },
  {
-  "name": "Le Centquatre (104)",
+  "name": "Le Cancan Pigalle",
   "venue_id": null,
   "total": 2
  },
@@ -1535,7 +1460,7 @@
   "total": 2
  },
  {
-  "name": "Le Tamanoir",
+  "name": "Le Point Éphémère",
   "venue_id": null,
   "total": 2
  },
@@ -1550,12 +1475,12 @@
   "total": 2
  },
  {
-  "name": "L’ODÉON - Scène Musicale de Tremblay",
+  "name": "Mairie du 11e arrondissement",
   "venue_id": null,
   "total": 2
  },
  {
-  "name": "Mairie du 11e arrondissement",
+  "name": "Maison de Victor Hugo",
   "venue_id": null,
   "total": 2
  },
@@ -1580,6 +1505,11 @@
   "total": 2
  },
  {
+  "name": "Médiathèque Marguerite Duras",
+  "venue_id": null,
+  "total": 2
+ },
+ {
   "name": "Médiathèque Violette Leduc",
   "venue_id": null,
   "total": 2
@@ -1595,12 +1525,12 @@
   "total": 2
  },
  {
-  "name": "Pan Piper",
+  "name": "Pavillon de la Sirène",
   "venue_id": null,
   "total": 2
  },
  {
-  "name": "Pavillon de la Sirène",
+  "name": "SAINTE-CHAPELLE",
   "venue_id": null,
   "total": 2
  },
@@ -1611,11 +1541,6 @@
  },
  {
   "name": "Seine Musicale",
-  "venue_id": null,
-  "total": 2
- },
- {
-  "name": "Solum Paris",
   "venue_id": null,
   "total": 2
  },
@@ -1635,12 +1560,7 @@
   "total": 2
  },
  {
-  "name": "Temple Protestant",
-  "venue_id": null,
-  "total": 2
- },
- {
-  "name": "The Dissident Club Bastille",
+  "name": "Temple de l'Annonciation",
   "venue_id": null,
   "total": 2
  },
@@ -1656,16 +1576,6 @@
  },
  {
   "name": "Théâtre Jean Vilar",
-  "venue_id": null,
-  "total": 2
- },
- {
-  "name": "Théâtre Victor-Hugo",
-  "venue_id": null,
-  "total": 2
- },
- {
-  "name": "Théâtre de Passy",
   "venue_id": null,
   "total": 2
  },
@@ -1710,11 +1620,6 @@
   "total": 2
  },
  {
-  "name": "Église Notre-Dame-des-Champs",
-  "venue_id": null,
-  "total": 2
- },
- {
   "name": "Église Notre-Dame-des-Otages",
   "venue_id": null,
   "total": 2
@@ -1726,11 +1631,6 @@
  },
  {
   "name": "Église Saint Philippe du Roule",
-  "venue_id": null,
-  "total": 2
- },
- {
-  "name": "Église Saint-André de l'Europe",
   "venue_id": null,
   "total": 2
  },
@@ -1765,17 +1665,17 @@
   "total": 2
  },
  {
-  "name": "Église Saint-Médard",
-  "venue_id": null,
-  "total": 2
- },
- {
   "name": "Église Saint-Nicolas-du-Chardonnet",
   "venue_id": null,
   "total": 2
  },
  {
   "name": "Église Saint-Paul-Saint-Louis",
+  "venue_id": null,
+  "total": 2
+ },
+ {
+  "name": "Église Saint-Roch",
   "venue_id": null,
   "total": 2
  },
@@ -1805,6 +1705,11 @@
   "total": 2
  },
  {
+  "name": "Église luthérienne Saint-Pierre",
+  "venue_id": null,
+  "total": 2
+ },
+ {
   "name": "Église protestante allemande",
   "venue_id": null,
   "total": 2
@@ -1825,6 +1730,11 @@
   "total": 2
  },
  {
+  "name": "église Ste Marie des Batignolles",
+  "venue_id": null,
+  "total": 2
+ },
+ {
   "name": "AGECA",
   "venue_id": null,
   "total": 1
@@ -1840,6 +1750,11 @@
   "total": 1
  },
  {
+  "name": "Amphithéâtre Olivier Messiaen - Opéra Bastille",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "Amphithéâtre Richelieu de la Sorbonne",
   "venue_id": null,
   "total": 1
@@ -1851,6 +1766,16 @@
  },
  {
   "name": "Atelier AOFLO",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Atelier des artistes en exil",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Atelier du Verbe",
   "venue_id": null,
   "total": 1
  },
@@ -1885,17 +1810,17 @@
   "total": 1
  },
  {
+  "name": "Bibliothèque Arthur Rimbaud",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "Bibliothèque Buffon",
   "venue_id": null,
   "total": 1
  },
  {
   "name": "Bibliothèque Forney",
-  "venue_id": null,
-  "total": 1
- },
- {
-  "name": "Bibliothèque Germaine Tillion",
   "venue_id": null,
   "total": 1
  },
@@ -1920,7 +1845,7 @@
   "total": 1
  },
  {
-  "name": "Bibliothèque Rainer Maria Rilke",
+  "name": "Bibliothèque Robert Sabatier",
   "venue_id": null,
   "total": 1
  },
@@ -1990,6 +1915,11 @@
   "total": 1
  },
  {
+  "name": "Cathédrale ukrainienne Saint Volodymyr le Grand",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "Centre Culturel Arménien Alex Manoogian",
   "venue_id": null,
   "total": 1
@@ -2020,6 +1950,11 @@
   "total": 1
  },
  {
+  "name": "Chapelle Notre-Dame-des-Anges",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "Chapelle Saint-Jean",
   "venue_id": null,
   "total": 1
@@ -2045,22 +1980,12 @@
   "total": 1
  },
  {
-  "name": "Conservatoire Darius-Milhaud",
-  "venue_id": null,
-  "total": 1
- },
- {
-  "name": "Conservatoire Léo Delibes",
-  "venue_id": null,
-  "total": 1
- },
- {
   "name": "Conservatoire Municipal Jacques Ibert",
   "venue_id": null,
   "total": 1
  },
  {
-  "name": "Conservatoire Municipal Maurice Ravel",
+  "name": "Conservatoire municipal Claude Debussy - La Jonquière",
   "venue_id": null,
   "total": 1
  },
@@ -2070,7 +1995,12 @@
   "total": 1
  },
  {
-  "name": "Couvent Saint-François de Paris",
+  "name": "Couvent de l'Annonciation",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Couvent des Dominicains",
   "venue_id": null,
   "total": 1
  },
@@ -2105,11 +2035,6 @@
   "total": 1
  },
  {
-  "name": "Enseigne des Oudin",
-  "venue_id": null,
-  "total": 1
- },
- {
   "name": "Espace Daniel-Sorano",
   "venue_id": null,
   "total": 1
@@ -2125,11 +2050,6 @@
   "total": 1
  },
  {
-  "name": "FGO Barbara",
-  "venue_id": null,
-  "total": 1
- },
- {
   "name": "Ferme Caillard",
   "venue_id": null,
   "total": 1
@@ -2141,6 +2061,11 @@
  },
  {
   "name": "Fondation Eugène Napoléon",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Fondation de l'Allemagne – Maison Heinrich Heine - Cité Internationale Universitaire de Paris",
   "venue_id": null,
   "total": 1
  },
@@ -2165,7 +2090,7 @@
   "total": 1
  },
  {
-  "name": "GRIFFON",
+  "name": "Generator Paris",
   "venue_id": null,
   "total": 1
  },
@@ -2176,6 +2101,11 @@
  },
  {
   "name": "Grand Amphithéâtre de la Sorbonne",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Ground Control",
   "venue_id": null,
   "total": 1
  },
@@ -2220,6 +2150,11 @@
   "total": 1
  },
  {
+  "name": "L'Alhambra",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "L'Apollo Théâtre",
   "venue_id": null,
   "total": 1
@@ -2231,6 +2166,11 @@
  },
  {
   "name": "L'Entrepôt",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "L'Institut du Monde Arabe",
   "venue_id": null,
   "total": 1
  },
@@ -2300,11 +2240,6 @@
   "total": 1
  },
  {
-  "name": "La Gare",
-  "venue_id": null,
-  "total": 1
- },
- {
   "name": "La Gaîté Lyrique",
   "venue_id": null,
   "total": 1
@@ -2315,17 +2250,22 @@
   "total": 1
  },
  {
+  "name": "La Mission Bretonne - Ti ar Vretoned",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "La Scène du Canal - Espace Jemmapes",
   "venue_id": null,
   "total": 1
  },
  {
-  "name": "La Trockette",
+  "name": "La Tour Voisine",
   "venue_id": null,
   "total": 1
  },
  {
-  "name": "La maison de la Grèce",
+  "name": "La Trockette",
   "venue_id": null,
   "total": 1
  },
@@ -2345,12 +2285,12 @@
   "total": 1
  },
  {
-  "name": "Le Cadre Noir",
+  "name": "Le Black Dog",
   "venue_id": null,
   "total": 1
  },
  {
-  "name": "Le Café de la Danse",
+  "name": "Le Cirque",
   "venue_id": null,
   "total": 1
  },
@@ -2360,17 +2300,7 @@
   "total": 1
  },
  {
-  "name": "Le Klub",
-  "venue_id": null,
-  "total": 1
- },
- {
   "name": "Le Nouveau Casino",
-  "venue_id": null,
-  "total": 1
- },
- {
-  "name": "Le Point Éphémère",
   "venue_id": null,
   "total": 1
  },
@@ -2381,6 +2311,11 @@
  },
  {
   "name": "Le Sunset/Sunside",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Le Tamanoir",
   "venue_id": null,
   "total": 1
  },
@@ -2396,6 +2331,11 @@
  },
  {
   "name": "Les Étoiles",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "L’ODÉON - Scène Musicale de Tremblay",
   "venue_id": null,
   "total": 1
  },
@@ -2420,7 +2360,12 @@
   "total": 1
  },
  {
-  "name": "Maison de Victor Hugo",
+  "name": "Mairie du 5e arrondissement",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Mairie du 7e arrondissement",
   "venue_id": null,
   "total": 1
  },
@@ -2460,11 +2405,6 @@
   "total": 1
  },
  {
-  "name": "Médiathèque Hélène Berr",
-  "venue_id": null,
-  "total": 1
- },
- {
   "name": "Médiathèque Virginia Woolf",
   "venue_id": null,
   "total": 1
@@ -2481,6 +2421,11 @@
  },
  {
   "name": "Palais des Congrès - Issy Les Moulineaux",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Pan Piper",
   "venue_id": null,
   "total": 1
  },
@@ -2510,11 +2455,6 @@
   "total": 1
  },
  {
-  "name": "Péniche Anako",
-  "venue_id": null,
-  "total": 1
- },
- {
   "name": "QG Oberkampf",
   "venue_id": null,
   "total": 1
@@ -2540,6 +2480,11 @@
   "total": 1
  },
  {
+  "name": "Solum Paris",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "Studio Le Regard du cygne",
   "venue_id": null,
   "total": 1
@@ -2560,12 +2505,22 @@
   "total": 1
  },
  {
+  "name": "Temple Protestant",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "Temple protestant du Raincy",
   "venue_id": null,
   "total": 1
  },
  {
   "name": "Tennessee Bar",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "The Dissident Club Bastille",
   "venue_id": null,
   "total": 1
  },
@@ -2600,7 +2555,7 @@
   "total": 1
  },
  {
-  "name": "Théâtre Traversière",
+  "name": "Théâtre Victor-Hugo",
   "venue_id": null,
   "total": 1
  },
@@ -2611,6 +2566,11 @@
  },
  {
   "name": "Théâtre de Gennevilliers (T2G)",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Théâtre de Passy",
   "venue_id": null,
   "total": 1
  },
@@ -2656,6 +2616,11 @@
  },
  {
   "name": "Théâtre les 3T",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Tiki Playa",
   "venue_id": null,
   "total": 1
  },
@@ -2710,17 +2675,22 @@
   "total": 1
  },
  {
+  "name": "Église Notre-Dame-des-Champs",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "Église Notre-Dame-des-Foyers",
   "venue_id": null,
   "total": 1
  },
  {
-  "name": "Église Notre-Dame-du-Liban",
+  "name": "Église Notre-Dame-du-Travail",
   "venue_id": null,
   "total": 1
  },
  {
-  "name": "Église Notre-Dame-du-Travail",
+  "name": "Église Saint-André de l'Europe",
   "venue_id": null,
   "total": 1
  },
@@ -2740,17 +2710,22 @@
   "total": 1
  },
  {
-  "name": "Église Saint-Eloi",
-  "venue_id": null,
-  "total": 1
- },
- {
   "name": "Église Saint-Joseph Artisan",
   "venue_id": null,
   "total": 1
  },
  {
+  "name": "Église Saint-Joseph des Carmes",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "Église Saint-Leu-Saint-Gilles",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Église Saint-Médard",
   "venue_id": null,
   "total": 1
  },
@@ -2765,7 +2740,7 @@
   "total": 1
  },
  {
-  "name": "Église Saint-Vincent-de-Paul",
+  "name": "Église Saint-Thomas-d'Aquin",
   "venue_id": null,
   "total": 1
  },
@@ -2791,6 +2766,11 @@
  },
  {
   "name": "Église Saints-Sauveur-et-Maroun",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Église St-Antoine-des-Quinze-Vingts",
   "venue_id": null,
   "total": 1
  },
@@ -2821,11 +2801,6 @@
  },
  {
   "name": "Église réformée du Saint-Esprit",
-  "venue_id": null,
-  "total": 1
- },
- {
-  "name": "Église suédoise",
   "venue_id": null,
   "total": 1
  },
