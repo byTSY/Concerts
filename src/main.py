@@ -40,7 +40,7 @@ import re
 import time
 from datetime import datetime, timedelta, timezone
 
-from . import catalog, cloud, discover, history, match, members, newsletter, notify, publish, venue_check
+from . import catalog, cloud, discover, history, match, members, newsletter, notify, publish, sourceguard, venue_check
 from .library import deezer as deezer_library, spotify as spotify_library
 from .library.base import SourceError
 from .sources import bandsintown, dice, offi, qfap, ticketmaster, venues as venue_pages
@@ -133,6 +133,11 @@ def common(settings, db, store):
     events += run_source("Que faire à Paris", status, qfap.fetch, settings)
     events += run_source("Offi", status, offi.fetch, settings)
     events += run_source("Dice", status, dice.fetch, settings)
+    # Garde-fou : une grande source qui rend beaucoup moins que d'habitude (page vide, blocage)
+    # garde ses concerts de la dernière lecture normale, et l'admin est prévenu
+    events, alerts = sourceguard.apply(events, status)
+    for alert in alerts:
+        notify.queue(db, alert["kind"], to_admin=True, payload=alert["payload"], dedupe=alert["dedupe"])
     # Sites des salles en dernier : leur lecture est contrôlée face aux concerts des billetteries
     broken, readable = [], []
     events += run_source("Sites des salles", status, venue_pages.fetch, venues_cfg, events, broken, readable)

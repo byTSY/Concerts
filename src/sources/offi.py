@@ -134,6 +134,8 @@ def fetch(settings, first_page=1):
             last = min(_last_page(page), MAX_PAGES)
         fiches = [_parse(b) for b in BLOCK_RE.split(page)[1:]]
         if not fiches:
+            if n == first_page:
+                log(f"  Offi : aucune fiche sur la page {n} ({len(page)} caractères) : page vide ou présentation changée")
             break
         # Page identique à la précédente : le serveur a renvoyé une page déjà lue, ce qui
         # ferait perdre en silence c. 15 fiches (constaté le 7 octobre 2026). On la redemande.

@@ -18,7 +18,8 @@ from .util import DATA, load_json, log, save_json, today_iso
 
 PATH = DATA / "concerts.json"
 BADGE_DAYS = 7
-STORED = ("title", "date", "time", "venue", "genre", "price", "links")
+STORED = ("title", "date", "time", "venue", "genre", "price", "links",
+          "artists")  # artistes : reprise d'une source en panne (version 1.17.0)
 
 
 def kind_of(ev):

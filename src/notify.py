@@ -19,7 +19,7 @@ from email.message import EmailMessage
 from email.utils import formataddr, make_msgid
 from zoneinfo import ZoneInfo
 
-from . import members
+from . import members, sourceguard
 from .newsletter import SITE_URL, connect, smtp_settings
 from .util import log
 
@@ -179,6 +179,20 @@ def render(row, user, site):
                 f"Le traitement de la semaine n'a pas pu lire la page programme de {venue} : ses concerts ne "
                 f"viennent plus que des billetteries.\nPage : {p.get('url') or ''}\nRaisons :\n{reasons}\n\n"
                 f"Le site de la salle a peut-être changé d'adresse ou de présentation.\n\n{admin_link}")
+    if kind in ("source_down", "source_reset"):
+        source, usual, since = p.get("source", ""), p.get("usual", 0), p.get("since", "")
+        if kind == "source_down":
+            return (f"Source en panne : {source}",
+                    f"Le traitement de la semaine n'a lu que {p.get('count', 0)} concerts sur {source}, contre "
+                    f"c. {usual} lors de sa dernière lecture normale (le {since}).\n"
+                    f"Pour ne pas vider le site, {p.get('restored', 0)} concerts de cette lecture ont été repris : "
+                    f"ils restent affichés tant que la source ne répond pas, {sourceguard.MAX_DAYS} jours au plus.\n"
+                    f"Le site de la source a peut-être changé de présentation ou refuse désormais les lectures "
+                    f"automatiques.")
+        return (f"Source toujours en panne : {source}",
+                f"{source} ne rend plus que {p.get('count', 0)} concerts depuis plus de {sourceguard.MAX_DAYS} jours "
+                f"(c. {usual} lors de la dernière lecture normale, le {since}). Ses anciens concerts ne sont plus "
+                f"repris : ce volume devient le volume normal de la source.")
     if kind == "spotify_ready":
         return ("Votre accès Spotify est ouvert",
                 f"Bonjour {name},\n\nVotre accès Spotify est ouvert. Ouvrez le site et cliquez sur « Connecter Spotify » : "
