@@ -17,7 +17,7 @@
  {
   "name": "La Cigale",
   "venue_id": "cigale",
-  "total": 100
+  "total": 101
  },
  {
   "name": "Maison de la Radio et de la Musique",
@@ -142,7 +142,7 @@
  {
   "name": "POPUP!",
   "venue_id": null,
-  "total": 35
+  "total": 34
  },
  {
   "name": "Église Saint-Julien-le-Pauvre",
@@ -150,14 +150,19 @@
   "total": 34
  },
  {
+  "name": "SUPERSONIC",
+  "venue_id": null,
+  "total": 33
+ },
+ {
   "name": "Philharmonie de Paris",
   "venue_id": null,
   "total": 32
  },
  {
-  "name": "SUPERSONIC",
+  "name": "Le Chinois",
   "venue_id": null,
-  "total": 32
+  "total": 31
  },
  {
   "name": "Petit Bain",
@@ -166,11 +171,6 @@
  },
  {
   "name": "Conservatoire à rayonnement régional de Paris - Ida Rubinstein",
-  "venue_id": null,
-  "total": 30
- },
- {
-  "name": "Le Chinois",
   "venue_id": null,
   "total": 30
  },
@@ -600,11 +600,6 @@
   "total": 7
  },
  {
-  "name": "Oratoire du Louvre",
-  "venue_id": null,
-  "total": 7
- },
- {
   "name": "Théâtre du Casino",
   "venue_id": null,
   "total": 7
@@ -641,6 +636,11 @@
  },
  {
   "name": "Le Pavillon de la Sirène",
+  "venue_id": null,
+  "total": 6
+ },
+ {
+  "name": "Oratoire du Louvre",
   "venue_id": null,
   "total": 6
  },
@@ -1345,6 +1345,11 @@
   "total": 2
  },
  {
+  "name": "Virage",
+  "venue_id": null,
+  "total": 2
+ },
+ {
   "name": "Virtuoz Club",
   "venue_id": null,
   "total": 2
@@ -1525,6 +1530,11 @@
   "total": 1
  },
  {
+  "name": "CENTRE CERISE",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "Cathédrale Saint Louis",
   "venue_id": null,
   "total": 1
@@ -1596,6 +1606,11 @@
  },
  {
   "name": "Couvent des Dominicains",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "DOCK B",
   "venue_id": null,
   "total": 1
  },
@@ -1790,11 +1805,6 @@
   "total": 1
  },
  {
-  "name": "La Mission Bretonne - Ti ar Vretoned",
-  "venue_id": null,
-  "total": 1
- },
- {
   "name": "La Mécanique ondulatoire",
   "venue_id": null,
   "total": 1
@@ -1866,6 +1876,11 @@
  },
  {
   "name": "L’ODÉON - Scène Musicale de Tremblay",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "Mairie de Paris Centre",
   "venue_id": null,
   "total": 1
  },
@@ -1980,6 +1995,11 @@
   "total": 1
  },
  {
+  "name": "Salle Jean Dame",
+  "venue_id": null,
+  "total": 1
+ },
+ {
   "name": "Salle Turenne - Hôtel national des Invalides",
   "venue_id": null,
   "total": 1
@@ -2021,6 +2041,11 @@
  },
  {
   "name": "Tennessee Bar",
+  "venue_id": null,
+  "total": 1
+ },
+ {
+  "name": "The Dissident Club Bastille",
   "venue_id": null,
   "total": 1
  },
@@ -2131,11 +2156,6 @@
  },
  {
   "name": "Village by CA",
-  "venue_id": null,
-  "total": 1
- },
- {
-  "name": "Virage",
   "venue_id": null,
   "total": 1
  },

@@ -1,57 +1,5 @@
 [
  {
-  "id": "ba9101293cbc",
-  "title": "Aria da Capo : concert et théâtre",
-  "date": "2026-12-14",
-  "time": null,
-  "time_source": null,
-  "venue": "Théâtre de la Ville - Abbesses",
-  "venue_id": null,
-  "address": "31 rue des Abbesses",
-  "city": "Paris",
-  "price": null,
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": "https://cdn.paris.fr/qfapv4/2026/07/16/huge-e72e0ef571fd9286232b19753d664921.jpg",
-  "links": [
-   {
-    "source": "Que faire à Paris",
-    "url": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/theatre/aria-da-capo-severine-chavrier"
-   }
-  ],
-  "artists": [],
-  "description": "Entre fugue et fougue, le charme insolent de quatre adolescents à l'aube d'une carrière d'instrumentiste.",
-  "first_seen": "2026-12-07",
-  "badge": null
- },
- {
-  "id": "4e8414e46478",
-  "title": "Agenda Culturel du Conservatoire Charles Munch 2026 2027",
-  "date": "2026-12-14",
-  "time": null,
-  "time_source": null,
-  "venue": "Conservatoire Municipal Charles Munch",
-  "venue_id": null,
-  "address": "7, rue Duranti",
-  "city": "Paris",
-  "price": "Gratuit",
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": "https://cdn.paris.fr/qfapv4/2025/12/03/huge-61acf6eb1398698c4d32e57c4034ab0d.jpg",
-  "links": [
-   {
-    "source": "Que faire à Paris",
-    "url": "https://www.paris.fr/evenements/agenda-culturel-du-conservatoire-charles-munch-124182"
-   }
-  ],
-  "artists": [],
-  "description": "Retrouvez les évènements, spectacles et temps forts du Conservatoire Charles Munch",
-  "first_seen": "2026-10-07",
-  "badge": null
- },
- {
   "id": "d86dc5ac7c35",
   "title": "L'agenda du Conservatoire Gustave Charpentier",
   "date": "2026-12-14",
@@ -78,6 +26,32 @@
   "badge": null
  },
  {
+  "id": "ba9101293cbc",
+  "title": "Aria da Capo : concert et théâtre",
+  "date": "2026-12-14",
+  "time": null,
+  "time_source": null,
+  "venue": "Théâtre de la Ville - Abbesses",
+  "venue_id": null,
+  "address": "31 rue des Abbesses",
+  "city": "Paris",
+  "price": null,
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": "https://cdn.paris.fr/qfapv4/2026/07/16/huge-e72e0ef571fd9286232b19753d664921.jpg",
+  "links": [
+   {
+    "source": "Que faire à Paris",
+    "url": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/theatre/aria-da-capo-severine-chavrier"
+   }
+  ],
+  "artists": [],
+  "description": "Entre fugue et fougue, le charme insolent de quatre adolescents à l'aube d'une carrière d'instrumentiste.",
+  "first_seen": "2026-12-07",
+  "badge": null
+ },
+ {
   "id": "43233fce4ff6",
   "title": "Jam Session Funk au 38Riv, animée par Pierre Gibbe",
   "date": "2026-12-14",
@@ -100,32 +74,6 @@
   ],
   "artists": [],
   "description": "Un premier set pour poser l’ambiance, puis la scène s’ouvre : musicien·ne·s de tous horizons, confirmé·e·s et émergent·e·s, se retrouvent autour d’une jam libre et vibrante. Ici, l’écoute prime, les styles se mêlent, les énergies circulent. Piano droit, clavier, contrebasse et batterie à disposition, le reste, c’est vous qui l’inventez.",
-  "first_seen": "2026-10-07",
-  "badge": null
- },
- {
-  "id": "d5f682dc21f2",
-  "title": "« Novecento » de Alessandro Baricco",
-  "date": "2026-12-14",
-  "time": null,
-  "time_source": null,
-  "venue": "Théâtre Artistic Athévains",
-  "venue_id": null,
-  "address": "45 Bis rue Richard Lenoir",
-  "city": "Paris",
-  "price": "Tarifs Tarif plein: 35€ Tarif senior (+ de 60 ans): 28€ Tarif PMR : 21€ Demandeurs d'emploi/intermittents : 21€ étudiants/-26 ans : 10€",
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": "https://cdn.paris.fr/qfapv4/2026/09/14/huge-d068c4976582d31b59d9ae309c421a54.jpg",
-  "links": [
-   {
-    "source": "Que faire à Paris",
-    "url": "https://artistictheatre.com/novecento/"
-   }
-  ],
-  "artists": [],
-  "description": "Au fond, qui est-ce Novecento ?\r\nCet enfant prodigue de la musique, orphelin adopté, élevé sur un paquebot qu’il n’a jamais quitté, histoire du siècle dernier, un peu pas croyable il faut bien dire, est-ce que, finalement, on peut réussir à s’en faire une idée ?",
   "first_seen": "2026-10-07",
   "badge": null
  },
@@ -156,6 +104,32 @@
   ],
   "artists": [],
   "description": "Un premier set pour poser l’ambiance, puis la scène s’ouvre : musicien·ne·s de tous horizons, confirmé·e·s et émergent·e·s, se retrouvent autour d’une jam libre et vibrante. Ici, l’écoute prime, les styles se mêlent, les énergies circulent. Piano droit, clavier, contrebasse et batterie à disposition — le reste, c’est vous qui l’inventez.",
+  "first_seen": "2026-10-07",
+  "badge": null
+ },
+ {
+  "id": "d5f682dc21f2",
+  "title": "« Novecento » de Alessandro Baricco",
+  "date": "2026-12-14",
+  "time": null,
+  "time_source": null,
+  "venue": "Théâtre Artistic Athévains",
+  "venue_id": null,
+  "address": "45 Bis rue Richard Lenoir",
+  "city": "Paris",
+  "price": "Tarifs Tarif plein: 35€ Tarif senior (+ de 60 ans): 28€ Tarif PMR : 21€ Demandeurs d'emploi/intermittents : 21€ étudiants/-26 ans : 10€",
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": "https://cdn.paris.fr/qfapv4/2026/09/14/huge-d068c4976582d31b59d9ae309c421a54.jpg",
+  "links": [
+   {
+    "source": "Que faire à Paris",
+    "url": "https://artistictheatre.com/novecento/"
+   }
+  ],
+  "artists": [],
+  "description": "Au fond, qui est-ce Novecento ?\r\nCet enfant prodigue de la musique, orphelin adopté, élevé sur un paquebot qu’il n’a jamais quitté, histoire du siècle dernier, un peu pas croyable il faut bien dire, est-ce que, finalement, on peut réussir à s’en faire une idée ?",
   "first_seen": "2026-10-07",
   "badge": null
  },
@@ -212,29 +186,29 @@
   "badge": null
  },
  {
-  "id": "3c89b7cf95c4",
-  "title": "Marc Berthoumieux en résidence artistique au CMA9",
+  "id": "4e8414e46478",
+  "title": "Agenda Culturel du Conservatoire Charles Munch 2026 2027",
   "date": "2026-12-14",
   "time": null,
   "time_source": null,
-  "venue": "Conservatoire Municipal Nadia et Lili Boulanger",
+  "venue": "Conservatoire Municipal Charles Munch",
   "venue_id": null,
-  "address": "17 Rue de Rochechouart",
+  "address": "7, rue Duranti",
   "city": "Paris",
   "price": "Gratuit",
   "on_sale": null,
   "status": null,
   "genre": null,
-  "image": "https://cdn.paris.fr/qfapv4/2026/10/15/huge-40ae867929decf2a70b7abfbb687bf50.png",
+  "image": "https://cdn.paris.fr/qfapv4/2025/12/03/huge-61acf6eb1398698c4d32e57c4034ab0d.jpg",
   "links": [
    {
     "source": "Que faire à Paris",
-    "url": "https://www.paris.fr/evenements/marc-berthoumieux-en-residence-artistique-au-cma9-126144"
+    "url": "https://www.paris.fr/evenements/agenda-culturel-du-conservatoire-charles-munch-124182"
    }
   ],
   "artists": [],
-  "description": "Cette saison, le Conservatoire Nadia et Lili Boulanger accueille l’accordéoniste, compositeur et arrangeur Marc Berthoumieux en résidence artistique. Tout au long de l’année, élèves et enseignants partageront avec cet artiste majeur du jazz français contemporain une aventure collective placée sous le signe de l’écriture, de l’improvisation et de la création musicale.",
-  "first_seen": "2026-11-02",
+  "description": "Retrouvez les évènements, spectacles et temps forts du Conservatoire Charles Munch",
+  "first_seen": "2026-10-07",
   "badge": null
  },
  {
@@ -261,6 +235,32 @@
   "artists": [],
   "description": "Inspiré par des artistes comme Yussef Dayes, Braxton Cook, Marcus Miller ou encore Kiefer, Apollo Sessions puise dans le jazz contemporain, le hip-hop et le funk pour créer une matière sonore expressive, transcendante, ancrée dans le présent.",
   "first_seen": "2026-10-07",
+  "badge": null
+ },
+ {
+  "id": "3c89b7cf95c4",
+  "title": "Marc Berthoumieux en résidence artistique au CMA9",
+  "date": "2026-12-14",
+  "time": null,
+  "time_source": null,
+  "venue": "Conservatoire Municipal Nadia et Lili Boulanger",
+  "venue_id": null,
+  "address": "17 Rue de Rochechouart",
+  "city": "Paris",
+  "price": "Gratuit",
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": "https://cdn.paris.fr/qfapv4/2026/10/15/huge-40ae867929decf2a70b7abfbb687bf50.png",
+  "links": [
+   {
+    "source": "Que faire à Paris",
+    "url": "https://www.paris.fr/evenements/marc-berthoumieux-en-residence-artistique-au-cma9-126144"
+   }
+  ],
+  "artists": [],
+  "description": "Cette saison, le Conservatoire Nadia et Lili Boulanger accueille l’accordéoniste, compositeur et arrangeur Marc Berthoumieux en résidence artistique. Tout au long de l’année, élèves et enseignants partageront avec cet artiste majeur du jazz français contemporain une aventure collective placée sous le signe de l’écriture, de l’improvisation et de la création musicale.",
+  "first_seen": "2026-11-02",
   "badge": null
  },
  {
@@ -1029,7 +1029,7 @@
   "city": "Paris",
   "price": null,
   "on_sale": "2026-05-22T08:00:00Z",
-  "status": "onsale",
+  "status": "offsale",
   "genre": "Metal",
   "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_PORTRAIT_16_9.jpg",
   "links": [
@@ -1083,7 +1083,7 @@
   "city": "Paris",
   "price": null,
   "on_sale": "2026-06-10T14:10:06Z",
-  "status": "onsale",
+  "status": "offsale",
   "genre": "Metal",
   "image": "https://s1.ticketm.net/dam/a/fa0/fd00ab2d-4c95-465d-a205-6e83d9884fa0_389351_RETINA_PORTRAIT_16_9.jpg",
   "links": [
@@ -1179,13 +1179,13 @@
  },
  {
   "id": "6a9d81b12077",
-  "title": "Spite House + Prize Horse + Long Lost",
+  "title": "Spite House • Prize Horse • Long Lost",
   "date": "2026-12-14",
   "time": "19:00",
-  "time_source": "Dice",
-  "venue": "Supersonic",
+  "time_source": "Que faire à Paris",
+  "venue": "SUPERSONIC",
   "venue_id": null,
-  "address": "9 Rue Biscornet, 75012 Paris",
+  "address": "9 Rue Biscornet",
   "city": "Paris",
   "price": "Gratuit",
   "on_sale": null,
@@ -1193,10 +1193,6 @@
   "genre": null,
   "image": "https://cdn.paris.fr/qfapv4/2025/03/31/huge-a857a49cc4e62de16c6ec61ef632350d.jpg",
   "links": [
-   {
-    "source": "Dice",
-    "url": "https://dice.fm/event/6a904a8631e6de0001273f0f"
-   },
    {
     "source": "Que faire à Paris",
     "url": "https://www.paris.fr/evenements/spite-house-prize-horse-long-lost-118167"
@@ -1453,17 +1449,13 @@
   "city": "Paris",
   "price": null,
   "on_sale": "2025-11-28T09:00:00Z",
-  "status": "onsale",
+  "status": "offsale",
   "genre": "Chanson Francaise",
   "image": "https://s1.ticketm.net/dam/c/0d2/1201f713-3288-4790-854a-ae42895450d2_105931_RETINA_PORTRAIT_16_9.jpg",
   "links": [
    {
     "source": "Ticketmaster",
     "url": "https://www.ticketmaster.fr/fr/manifestation/sam-sauvage-billet/idmanif/641629/idtier/18864121"
-   },
-   {
-    "source": "Dice",
-    "url": "https://dice.fm/event/69d516b1b7501d0001c8b1f5"
    }
   ],
   "artists": [],
@@ -1483,7 +1475,7 @@
   "city": "Paris",
   "price": null,
   "on_sale": "2025-10-01T09:59:46Z",
-  "status": "onsale",
+  "status": "offsale",
   "genre": "Hip-Hop/Rap",
   "image": "https://s1.ticketm.net/dam/a/e56/262c36a5-faee-4bb6-98c3-02cfc5b68e56_660751_RETINA_PORTRAIT_16_9.jpg",
   "links": [
@@ -1511,7 +1503,7 @@
   "city": "Paris",
   "price": null,
   "on_sale": "2026-04-14T10:23:32Z",
-  "status": "onsale",
+  "status": "offsale",
   "genre": "Chanson Francaise",
   "image": "https://s1.ticketm.net/dam/a/589/cd23a337-f1c7-428e-b9ad-761bf3bf5589_1180491_RETINA_PORTRAIT_16_9.jpg",
   "links": [
@@ -1539,7 +1531,7 @@
   "city": "Paris",
   "price": null,
   "on_sale": "2026-06-04T16:00:00Z",
-  "status": "onsale",
+  "status": "offsale",
   "genre": "Hip-Hop/Rap",
   "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_PORTRAIT_16_9.jpg",
   "links": [
@@ -1567,7 +1559,7 @@
   "city": "Paris",
   "price": null,
   "on_sale": "2026-07-27T10:00:00Z",
-  "status": "onsale",
+  "status": "offsale",
   "genre": "Jazz",
   "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_PORTRAIT_16_9.jpg",
   "links": [
@@ -1634,7 +1626,7 @@
   "badge": null
  },
  {
-  "id": "59fcd46bd82c",
+  "id": "59fcd46bd82cx",
   "title": "Les 4 Saisons de Vivaldi Intégrale & Petite Musique de Nuit de Mozart",
   "date": "2026-12-14",
   "time": "20:00",
@@ -1766,32 +1758,6 @@
   "description": "Programme\r\nGrétry, Méhul, Jadin… • Romances et airs d’opéra du 1er Empire.\r\n\r\nAvec Coline Dutilleul : mezzo-soprano et Anaïs Gaudemard : harpe.",
   "first_seen": "2026-12-14",
   "badge": "annonce"
- },
- {
-  "id": "dc1f6ac4816a",
-  "title": "TÄRA - First / Early Show",
-  "date": "2026-12-14",
-  "time": "20:00",
-  "time_source": "Dice",
-  "venue": "POPUP!",
-  "venue_id": null,
-  "address": "14 Rue Abel, 75012 Paris",
-  "city": "Paris",
-  "price": null,
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": null,
-  "links": [
-   {
-    "source": "Dice",
-    "url": "https://dice.fm/event/6a968482f63e3a0001e262fd"
-   }
-  ],
-  "artists": [],
-  "description": null,
-  "first_seen": "2026-11-02",
-  "badge": null
  },
  {
   "id": "01c4a097625e",
@@ -2470,32 +2436,6 @@
   "badge": null
  },
  {
-  "id": "206c31c88e04",
-  "title": "TÄRA - Second / Late Show",
-  "date": "2026-12-14",
-  "time": "21:30",
-  "time_source": "Dice",
-  "venue": "POPUP!",
-  "venue_id": null,
-  "address": "14 Rue Abel, 75012 Paris",
-  "city": "Paris",
-  "price": null,
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": null,
-  "links": [
-   {
-    "source": "Dice",
-    "url": "https://dice.fm/event/6ac655f4232a370001800a79"
-   }
-  ],
-  "artists": [],
-  "description": null,
-  "first_seen": "2026-11-09",
-  "badge": null
- },
- {
   "id": "b24e213b9716",
   "title": "Concert Gospel Hélios à l’Église Saint Philippe du Roule",
   "date": "2026-12-14",
@@ -2704,32 +2644,6 @@
   "badge": null
  },
  {
-  "id": "23e4e0e91494",
-  "title": "#JazzDeDemain Arlet Feuillard & The Syntest Quintet",
-  "date": "2026-12-14",
-  "time": "22:30",
-  "time_source": "Que faire à Paris",
-  "venue": "Le Baiser Salé",
-  "venue_id": null,
-  "address": "58 Rue des Lombards",
-  "city": "Paris",
-  "price": "Concerts à 21h : 12 euros Concerts à 22h30 : 9 euros Concerts à 19h : 14 euros.",
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": "https://cdn.paris.fr/qfapv4/2026/07/13/huge-8a248823e834c31b02144ed1c90c4dee.jpeg",
-  "links": [
-   {
-    "source": "Que faire à Paris",
-    "url": "https://www.lebaisersale.com/fr/agenda/5962-jazzdedemain-arlet-feuillard-the-syntest-quintet"
-   }
-  ],
-  "artists": [],
-  "description": "En quête de « leur son », Arlet Feuillard et le Syntest Quintet développent une musique où l’écriture, l’improvisation et la recherche collective se répondent en permanence.",
-  "first_seen": "2026-10-07",
-  "badge": null
- },
- {
   "id": "71fe77ba8abc",
   "title": "Concert d'Erella au Sunside",
   "date": "2026-12-14",
@@ -2752,6 +2666,32 @@
   ],
   "artists": [],
   "description": "Erella sera en concert à Paris au Sunside les 23 septembre, 29 octobre à 21h30 et le 26 novembre et 17 décembre 2026 à 19h30. Quatre rendez-vous qui permettront de découvrir en live les chansons de l'album «Héritages» et de plonger dans cet univers où musique, mémoire, création et liberté se rencontrent.",
+  "first_seen": "2026-10-07",
+  "badge": null
+ },
+ {
+  "id": "23e4e0e91494",
+  "title": "#JazzDeDemain Arlet Feuillard & The Syntest Quintet",
+  "date": "2026-12-14",
+  "time": "22:30",
+  "time_source": "Que faire à Paris",
+  "venue": "Le Baiser Salé",
+  "venue_id": null,
+  "address": "58 Rue des Lombards",
+  "city": "Paris",
+  "price": "Concerts à 21h : 12 euros Concerts à 22h30 : 9 euros Concerts à 19h : 14 euros.",
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": "https://cdn.paris.fr/qfapv4/2026/07/13/huge-8a248823e834c31b02144ed1c90c4dee.jpeg",
+  "links": [
+   {
+    "source": "Que faire à Paris",
+    "url": "https://www.lebaisersale.com/fr/agenda/5962-jazzdedemain-arlet-feuillard-the-syntest-quintet"
+   }
+  ],
+  "artists": [],
+  "description": "En quête de « leur son », Arlet Feuillard et le Syntest Quintet développent une musique où l’écriture, l’improvisation et la recherche collective se répondent en permanence.",
   "first_seen": "2026-10-07",
   "badge": null
  },
@@ -3916,6 +3856,32 @@
   ],
   "artists": [],
   "description": "jazz hypnotique",
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
+ },
+ {
+  "id": "09bc7f030cc2",
+  "title": "Dissident Bastille · T'MNIK · Duo",
+  "date": "2026-12-15",
+  "time": "21:00",
+  "time_source": "Dice",
+  "venue": "The Dissident Club Bastille",
+  "venue_id": null,
+  "address": "59 Rue de Charonne, 75011 Paris",
+  "city": "Paris",
+  "price": null,
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": null,
+  "links": [
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6b2032eec777c500017fe465"
+   }
+  ],
+  "artists": [],
+  "description": null,
   "first_seen": "2026-12-14",
   "badge": "annonce"
  },
@@ -12600,32 +12566,6 @@
   "badge": null
  },
  {
-  "id": "ad60caebdcfd",
-  "title": "Concert Hootenanny – Le Bourdon",
-  "date": "2026-12-20",
-  "time": "17:00",
-  "time_source": "Que faire à Paris",
-  "venue": "La Mission Bretonne - Ti ar Vretoned",
-  "venue_id": null,
-  "address": "22 rue Delambre",
-  "city": "Paris",
-  "price": "Tarifs : 10 € pour les non-adhérents 8 € pour les adhérents",
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-426c2b9b905ca870a5a88f6d32e0d7e5.png",
-  "links": [
-   {
-    "source": "Que faire à Paris",
-    "url": "https://www.paris.fr/evenements/concert-hootenanny-le-bourdon-128950"
-   }
-  ],
-  "artists": [],
-  "description": "Le folk club du Bourdon fait son grand retour !",
-  "first_seen": "2026-12-14",
-  "badge": "annonce"
- },
- {
   "id": "297b18318c87",
   "title": "LE BINGO DE MINIMA GESTÉ À LA FELICITÀ",
   "date": "2026-12-20",
@@ -19347,6 +19287,32 @@
   "badge": null
  },
  {
+  "id": "25679fdff1b7",
+  "title": "Morninglory 2027 New Year's Eve",
+  "date": "2026-12-31",
+  "time": "22:00",
+  "time_source": "Dice",
+  "venue": "DOCK B",
+  "venue_id": null,
+  "address": "1 Place de la Pointe, 93500 Pantin",
+  "city": "Paris",
+  "price": null,
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": null,
+  "links": [
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6b1ffc47cc1ad800010cf078"
+   }
+  ],
+  "artists": [],
+  "description": null,
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
+ },
+ {
   "id": "5a7212f43171",
   "title": "CALOÉ & GILLIAM SAYAD présentent Ella, Duke, Caloé, Gilliam … et vous ! MIDNIGHT JAZZ & GLAMOUR New Year's Eve 2027",
   "date": "2026-12-31",
@@ -20233,6 +20199,32 @@
   "description": null,
   "first_seen": "2026-11-28",
   "badge": null
+ },
+ {
+  "id": "27dc4287a66a",
+  "title": "Kollision Course + The Wealthy Hobos + Marie Lavezzi",
+  "date": "2027-01-02",
+  "time": "19:00",
+  "time_source": "Dice",
+  "venue": "Supersonic",
+  "venue_id": null,
+  "address": "9 Rue Biscornet, 75012 Paris",
+  "city": "Paris",
+  "price": null,
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": null,
+  "links": [
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6b2002a6cc56820001340d82"
+   }
+  ],
+  "artists": [],
+  "description": null,
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
  },
  {
   "id": "2c0708662cea",
@@ -21904,9 +21896,9 @@
   "date": "2027-01-07",
   "time": "19:30",
   "time_source": "Que faire à Paris",
-  "venue": "Oratoire du Louvre",
+  "venue": "Salle Jean Dame",
   "venue_id": null,
-  "address": "145 Rue Saint-Honoré",
+  "address": "17 rue Léopold Bellan",
   "city": "Paris",
   "price": "Gratuit",
   "on_sale": null,
@@ -22635,7 +22627,7 @@
   "badge": null
  },
  {
-  "id": "59fcd46bd82cx",
+  "id": "59fcd46bd82c",
   "title": "Les 4 Saisons de Vivaldi, Ave Maria, Concerto de Mendelssohn",
   "date": "2027-01-08",
   "time": "20:00",
@@ -23001,6 +22993,32 @@
   "badge": "annonce"
  },
  {
+  "id": "38cb965db9a0",
+  "title": "VIRAGE WINTER RAVE x GALOP GALOP",
+  "date": "2027-01-08",
+  "time": "23:00",
+  "time_source": "Dice",
+  "venue": "Virage",
+  "venue_id": null,
+  "address": "26 Rue Hélène Et François Missoffe, 75017 Paris",
+  "city": "Paris",
+  "price": null,
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": null,
+  "links": [
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6b16dcfc38a327000133b81d"
+   }
+  ],
+  "artists": [],
+  "description": null,
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
+ },
+ {
   "id": "25ec84407809",
   "title": "Jam vocale avec Thalie Bernard",
   "date": "2027-01-08",
@@ -23051,32 +23069,6 @@
   "description": null,
   "first_seen": "2026-12-07",
   "badge": null
- },
- {
-  "id": "38cb965db9a0",
-  "title": "VIRAGE WINTER RAVE x GALOP GALOP",
-  "date": "2027-01-08",
-  "time": "23:30",
-  "time_source": "Dice",
-  "venue": "Virage",
-  "venue_id": null,
-  "address": "26 Rue Hélène Et François Missoffe, 75017 Paris",
-  "city": "Paris",
-  "price": null,
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": null,
-  "links": [
-   {
-    "source": "Dice",
-    "url": "https://dice.fm/event/6b16dcfc38a327000133b81d"
-   }
-  ],
-  "artists": [],
-  "description": null,
-  "first_seen": "2026-12-14",
-  "badge": "annonce"
  },
  {
   "id": "258519f6c7c6",
@@ -23903,6 +23895,32 @@
    {
     "source": "Dice",
     "url": "https://dice.fm/event/6b0f06c0452fc0000191c944"
+   }
+  ],
+  "artists": [],
+  "description": null,
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
+ },
+ {
+  "id": "d5c892154c2a",
+  "title": "Winter Rave x Halfpipe Records",
+  "date": "2027-01-09",
+  "time": "23:00",
+  "time_source": "Dice",
+  "venue": "Virage",
+  "venue_id": null,
+  "address": "26 Rue Hélène Et François Missoffe, 75017 Paris",
+  "city": "Paris",
+  "price": null,
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": null,
+  "links": [
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6b2009554a50510001f81967"
    }
   ],
   "artists": [],
@@ -24793,32 +24811,6 @@
    {
     "source": "Dice",
     "url": "https://dice.fm/event/6b12b8f4bc7c930001db5a97"
-   }
-  ],
-  "artists": [],
-  "description": null,
-  "first_seen": "2026-12-14",
-  "badge": "annonce"
- },
- {
-  "id": "4d1a41727a98",
-  "title": "Screen Queens : SHREK IS A DRAG QUEEN !",
-  "date": "2027-01-12",
-  "time": "19:30",
-  "time_source": "Dice",
-  "venue": "Point Ephémère",
-  "venue_id": null,
-  "address": "200 Quai de Valmy, 75010 Paris-10E-Arrondissement",
-  "city": "Paris",
-  "price": null,
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": null,
-  "links": [
-   {
-    "source": "Dice",
-    "url": "https://dice.fm/event/6b1ffad7cc56820001229570"
    }
   ],
   "artists": [],
@@ -26250,7 +26242,7 @@
  },
  {
   "id": "749adb9b7cdd",
-  "title": "LA CH!CK: IT'S BRITNEY BITCH",
+  "title": "LA CH!CK: BRITNEY PARTY - WORK BITCH",
   "date": "2027-01-14",
   "time": "23:30",
   "time_source": "Dice",
@@ -26621,32 +26613,6 @@
   "badge": "annonce"
  },
  {
-  "id": "afebf0655e4a",
-  "title": "Dzayna",
-  "date": "2027-01-15",
-  "time": "20:00",
-  "time_source": "Que faire à Paris",
-  "venue": "La Scène du Canal",
-  "venue_id": null,
-  "address": "116 Quai de Jemmapes",
-  "city": "Paris",
-  "price": "Tarif réduit : 13 EUR Plein tarif : 16 EUR",
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": "https://cdn.paris.fr/qfapv4/2026/12/08/huge-4d883a4ca0f9437603fe2dcae2695f22.jpeg",
-  "links": [
-   {
-    "source": "Que faire à Paris",
-    "url": "https://www.paris.fr/evenements/dzayna-129036"
-   }
-  ],
-  "artists": [],
-  "description": "Polyphonies de la Méditerranée et d'ailleurs",
-  "first_seen": "2026-12-14",
-  "badge": "annonce"
- },
- {
   "id": "8f9ff68cb69a",
   "title": "Concert Eclats cuivrés - Bach par Opus 333",
   "date": "2027-01-15",
@@ -26671,6 +26637,32 @@
   "description": "Quatre saxhorns, un son unique : Opus333 fait naître des éclats cuivrés au cœur de la musique de chambre autour de JS Bach.",
   "first_seen": "2026-10-07",
   "badge": null
+ },
+ {
+  "id": "afebf0655e4a",
+  "title": "Dzayna",
+  "date": "2027-01-15",
+  "time": "20:00",
+  "time_source": "Que faire à Paris",
+  "venue": "La Scène du Canal",
+  "venue_id": null,
+  "address": "116 Quai de Jemmapes",
+  "city": "Paris",
+  "price": "Tarif réduit : 13 EUR Plein tarif : 16 EUR",
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": "https://cdn.paris.fr/qfapv4/2026/12/08/huge-4d883a4ca0f9437603fe2dcae2695f22.jpeg",
+  "links": [
+   {
+    "source": "Que faire à Paris",
+    "url": "https://www.paris.fr/evenements/dzayna-129036"
+   }
+  ],
+  "artists": [],
+  "description": "Polyphonies de la Méditerranée et d'ailleurs",
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
  },
  {
   "id": "bf3efb86e075",
@@ -27375,6 +27367,32 @@
   "description": "Un nouveau rendez-vous pour découvrir la musique sous toutes ses formes",
   "first_seen": "2026-12-07",
   "badge": null
+ },
+ {
+  "id": "85d7a4ec220d",
+  "title": "Audition-Concert au centre socioculturel Cerise",
+  "date": "2027-01-16",
+  "time": "15:30",
+  "time_source": "Que faire à Paris",
+  "venue": "CENTRE CERISE",
+  "venue_id": null,
+  "address": "46 rue Montorgueil",
+  "city": "Paris",
+  "price": "Gratuit",
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": "https://cdn.paris.fr/qfapv4/2026/11/02/huge-54e8eb99724dd680b4b57782232e3749.png",
+  "links": [
+   {
+    "source": "Que faire à Paris",
+    "url": "https://www.paris.fr/evenements/audition-concert-au-centre-socioculturel-cerise-129407"
+   }
+  ],
+  "artists": [],
+  "description": "Concert au Centre Cerise, 3ème rendez-vous de l'année pour le Conservatoire",
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
  },
  {
   "id": "d6d6dfe657a3",
@@ -32079,32 +32097,6 @@
   "badge": null
  },
  {
-  "id": "3be654c4b25d",
-  "title": "ALEMA x SOULATION",
-  "date": "2027-01-22",
-  "time": "20:30",
-  "time_source": "Que faire à Paris",
-  "venue": "La Dame de Canton",
-  "venue_id": null,
-  "address": "Quai François Mauriac",
-  "city": "Paris",
-  "price": "Plein tarif : 8 EUR",
-  "on_sale": null,
-  "status": null,
-  "genre": null,
-  "image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-ba021e7ebdd82bd295fa33555293a369.png",
-  "links": [
-   {
-    "source": "Que faire à Paris",
-    "url": "https://www.paris.fr/evenements/alema-x-soulation-129012"
-   }
-  ],
-  "artists": [],
-  "description": "Vivre une soirée comme nulle part ailleurs pour une expérience unique à bord de cette jonque légendaire, ancrée au cœur de Paris mais chargée d’histoire et de voyages autour du monde",
-  "first_seen": "2026-12-14",
-  "badge": "annonce"
- },
- {
   "id": "fc310fa113f2",
   "title": "Logicaltramp - The Spirit of Supertramp",
   "date": "2027-01-22",
@@ -32129,6 +32121,32 @@
   "description": "LOGICALTRAMP ravive avec éclat l’esprit de Supertramp : un hommage authentique, soutenu par les membres historiques, pour replonger dans des titres légendaires au charme intact. Un voyage musical fidèle, brillant & intensément Supertramp.",
   "first_seen": "2026-10-07",
   "badge": null
+ },
+ {
+  "id": "3be654c4b25d",
+  "title": "ALEMA x SOULATION",
+  "date": "2027-01-22",
+  "time": "20:30",
+  "time_source": "Que faire à Paris",
+  "venue": "La Dame de Canton",
+  "venue_id": null,
+  "address": "Quai François Mauriac",
+  "city": "Paris",
+  "price": "Plein tarif : 8 EUR",
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-ba021e7ebdd82bd295fa33555293a369.png",
+  "links": [
+   {
+    "source": "Que faire à Paris",
+    "url": "https://www.paris.fr/evenements/alema-x-soulation-129012"
+   }
+  ],
+  "artists": [],
+  "description": "Vivre une soirée comme nulle part ailleurs pour une expérience unique à bord de cette jonque légendaire, ancrée au cœur de Paris mais chargée d’histoire et de voyages autour du monde",
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
  },
  {
   "id": "736153c71071",
@@ -35185,7 +35203,7 @@
   "badge": null
  },
  {
-  "id": "d8845066b944x",
+  "id": "f7890774d6a4",
   "title": "ONE NIGHT OF QUEEN",
   "date": "2027-01-26",
   "time": "20:30",
@@ -35213,7 +35231,7 @@
   "badge": null
  },
  {
-  "id": "f7890774d6a4",
+  "id": "f7890774d6a4x",
   "title": "Gagnez des entrées pour le spectacle « One Night of Queen -Wembley 86 »",
   "date": "2027-01-26",
   "time": "20:30",
@@ -36131,6 +36149,32 @@
   ],
   "artists": [],
   "description": "Let’s jam on this beautiful péniche (barge) famous for its great music and artistic events.",
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
+ },
+ {
+  "id": "c6748784b9c5",
+  "title": "Concert des ateliers vocaux",
+  "date": "2027-01-28",
+  "time": "19:00",
+  "time_source": "Que faire à Paris",
+  "venue": "Mairie de Paris Centre",
+  "venue_id": null,
+  "address": "2 rue Eugene Spuller",
+  "city": "Paris",
+  "price": "Gratuit",
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": "https://cdn.paris.fr/qfapv4/2026/12/14/huge-a44b31742ad783120a7176f351cfcd27.jpg",
+  "links": [
+   {
+    "source": "Que faire à Paris",
+    "url": "https://www.paris.fr/evenements/concert-des-ateliers-vocaux-129439"
+   }
+  ],
+  "artists": [],
+  "description": "Rendez-vous pour un moment de partage et de convivialité",
   "first_seen": "2026-12-14",
   "badge": "annonce"
  },
@@ -44003,6 +44047,32 @@
   "badge": null
  },
  {
+  "id": "78a4301dcfe5",
+  "title": "FROM SALEM (RELEASE PARTY) + NAMURA + PINK's WIFE",
+  "date": "2027-02-08",
+  "time": "19:30",
+  "time_source": "Dice",
+  "venue": "Le Chinois",
+  "venue_id": null,
+  "address": "6 Place du Marché, 93100 Montreuil",
+  "city": "Paris",
+  "price": null,
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": null,
+  "links": [
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6b1bfce0bd03500001edbd59"
+   }
+  ],
+  "artists": [],
+  "description": null,
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
+ },
+ {
   "id": "0cac88f52e15",
   "title": "Quadeca",
   "date": "2027-02-08",
@@ -51521,6 +51591,10 @@
    {
     "source": "Ticketmaster",
     "url": "https://www.ticketmaster.fr/fr/manifestation/quinn-oulton-billet/idmanif/674137/idseance/4430721"
+   },
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6abf79278e43350001c452fa"
    }
   ],
   "artists": [
@@ -52330,6 +52404,32 @@
   "artists": [],
   "description": "De Vivaldi à Morricone, l’Italie en musique ! \r\nLe vendredi 26 février au Théâtre du Châtelet.",
   "first_seen": "2026-10-07",
+  "badge": null
+ },
+ {
+  "id": "8379e1df6fea",
+  "title": "Big Wett",
+  "date": "2027-02-26",
+  "time": "20:00",
+  "time_source": "Dice",
+  "venue": "POPUP!",
+  "venue_id": null,
+  "address": "14 Rue Abel, 75012 Paris",
+  "city": "Paris",
+  "price": null,
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": null,
+  "links": [
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6af33024769a1800017dd009"
+   }
+  ],
+  "artists": [],
+  "description": null,
+  "first_seen": "2026-12-07",
   "badge": null
  },
  {
@@ -55251,6 +55351,32 @@
   "description": null,
   "first_seen": "2026-11-02",
   "badge": null
+ },
+ {
+  "id": "17d87c3191f9",
+  "title": "MAMAMA",
+  "date": "2027-03-04",
+  "time": "20:00",
+  "time_source": "Dice",
+  "venue": "Point Ephémère",
+  "venue_id": null,
+  "address": "200 Quai de Valmy, 75010 Paris-10E-Arrondissement",
+  "city": "Paris",
+  "price": null,
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": null,
+  "links": [
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6aaabbf94ecd19000199d9c5"
+   }
+  ],
+  "artists": [],
+  "description": null,
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
  },
  {
   "id": "f14a06c1246a",
@@ -60268,7 +60394,7 @@
   "time_source": "Offi",
   "venue": "Oratoire du Louvre",
   "venue_id": null,
-  "address": "145 Rue Saint-Honoré",
+  "address": "145 rue Saint-Honoré",
   "city": "Paris",
   "price": null,
   "on_sale": null,
@@ -62857,16 +62983,12 @@
   "price": null,
   "on_sale": "2026-12-14T13:15:31Z",
   "status": "onsale",
-  "genre": "Folk, Pop / Rock",
+  "genre": "Rock",
   "image": "https://s1.ticketm.net/dam/a/7eb/e52bc59d-11b9-4926-9bb0-9d4944cc07eb_RETINA_PORTRAIT_16_9.jpg",
   "links": [
    {
     "source": "Ticketmaster",
     "url": "https://www.ticketmaster.fr/fr/manifestation/passenger-billet/idmanif/682473/idseance/4485881"
-   },
-   {
-    "source": "Offi",
-    "url": "https://www.offi.fr/concerts/casino-de-paris-1638/passenger-3333129.html"
    }
   ],
   "artists": [
@@ -63724,7 +63846,7 @@
   "time_source": "Offi",
   "venue": "Oratoire du Louvre",
   "venue_id": null,
-  "address": "145 Rue Saint-Honoré",
+  "address": "145 rue Saint-Honoré",
   "city": "Paris",
   "price": null,
   "on_sale": null,
@@ -68115,7 +68237,7 @@
   "time_source": "Offi",
   "venue": "Oratoire du Louvre",
   "venue_id": null,
-  "address": "145 Rue Saint-Honoré",
+  "address": "145 rue Saint-Honoré",
   "city": "Paris",
   "price": null,
   "on_sale": null,
@@ -75994,7 +76116,7 @@
   "price": null,
   "on_sale": "2026-12-09T08:21:09Z",
   "status": "onsale",
-  "genre": "Musique symphonique, Contemporain / Expérimental",
+  "genre": "Music",
   "image": "https://s1.ticketm.net/dam/c/aae/b503db1a-c908-473b-a218-96d123cd5aae_105501_RETINA_PORTRAIT_16_9.jpg",
   "links": [
    {
@@ -76004,10 +76126,6 @@
    {
     "source": "Ticketmaster",
     "url": "https://www.ticketmaster.fr/fr/manifestation/hans-zimmer-odyssees-symphoniques-billet/idmanif/681324/idseance/4477673"
-   },
-   {
-    "source": "Offi",
-    "url": "https://www.offi.fr/concerts/le-rex-3071/hans-zimmer-odyssees-symphoniques-3225881.html"
    }
   ],
   "artists": [],
@@ -80717,6 +80835,10 @@
    {
     "source": "Ticketmaster",
     "url": "https://www.ticketmaster.fr/fr/manifestation/chance-the-rapper-billet/idmanif/668277/idseance/4387682"
+   },
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6b1fee5937be550001da3ebd"
    }
   ],
   "artists": [
@@ -84186,7 +84308,7 @@
   "time_source": "Offi",
   "venue": "Oratoire du Louvre",
   "venue_id": null,
-  "address": "145 Rue Saint-Honoré",
+  "address": "145 rue Saint-Honoré",
   "city": "Paris",
   "price": null,
   "on_sale": null,
@@ -101084,6 +101206,32 @@
   "description": null,
   "first_seen": "2026-10-26",
   "badge": null
+ },
+ {
+  "id": "adcf58a917e0",
+  "title": "Bleu nuage",
+  "date": "2027-10-08",
+  "time": "20:00",
+  "time_source": "Dice",
+  "venue": "La Cigale",
+  "venue_id": "cigale",
+  "address": "120 Boulevard de Rochechouart, 75018 Paris",
+  "city": "Paris",
+  "price": null,
+  "on_sale": null,
+  "status": null,
+  "genre": null,
+  "image": null,
+  "links": [
+   {
+    "source": "Dice",
+    "url": "https://dice.fm/event/6b1fd4aa661bc5000196e35a"
+   }
+  ],
+  "artists": [],
+  "description": null,
+  "first_seen": "2026-12-14",
+  "badge": "annonce"
  },
  {
   "id": "4ee808b2badf",

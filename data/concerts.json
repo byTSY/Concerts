@@ -1023,17 +1023,13 @@
   },
   {
    "id": "6a9d81b12077",
-   "title": "Spite House + Prize Horse + Long Lost",
+   "title": "Spite House • Prize Horse • Long Lost",
    "date": "2026-12-14",
    "time": "19:00",
-   "venue": "Supersonic",
+   "venue": "SUPERSONIC",
    "genre": null,
    "price": "Gratuit",
    "links": [
-    {
-     "source": "Dice",
-     "url": "https://dice.fm/event/6a904a8631e6de0001273f0f"
-    },
     {
      "source": "Que faire à Paris",
      "url": "https://www.paris.fr/evenements/spite-house-prize-horse-long-lost-118167"
@@ -1318,7 +1314,7 @@
    ]
   },
   {
-   "id": "59fcd46bd82c",
+   "id": "59fcd46bd82cx",
    "title": "Les 4 Saisons de Vivaldi Intégrale & Petite Musique de Nuit de Mozart",
    "date": "2026-12-14",
    "time": "20:00",
@@ -1586,10 +1582,6 @@
     {
      "source": "Ticketmaster",
      "url": "https://www.ticketmaster.fr/fr/manifestation/sam-sauvage-billet/idmanif/641629/idtier/18864121"
-    },
-    {
-     "source": "Dice",
-     "url": "https://dice.fm/event/69d516b1b7501d0001c8b1f5"
     }
    ],
    "artists": [],
@@ -3333,6 +3325,28 @@
    "last_seen": "2026-12-14",
    "source_keys": [
     "Offi:3316444-2026-12-15T20:30"
+   ]
+  },
+  {
+   "id": "09bc7f030cc2",
+   "title": "Dissident Bastille · T'MNIK · Duo",
+   "date": "2026-12-15",
+   "time": "21:00",
+   "venue": "The Dissident Club Bastille",
+   "genre": null,
+   "price": null,
+   "links": [
+    {
+     "source": "Dice",
+     "url": "https://dice.fm/event/6b2032eec777c500017fe465"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Dice:6b2032eec777c500017fe465"
    ]
   },
   {
@@ -17169,6 +17183,28 @@
    ]
   },
   {
+   "id": "25679fdff1b7",
+   "title": "Morninglory 2027 New Year's Eve",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "venue": "DOCK B",
+   "genre": null,
+   "price": null,
+   "links": [
+    {
+     "source": "Dice",
+     "url": "https://dice.fm/event/6b1ffc47cc1ad800010cf078"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Dice:6b1ffc47cc1ad800010cf078"
+   ]
+  },
+  {
    "id": "2d3cd6bc29ca",
    "title": "Réveillon Prestige Big Party Vip 2027",
    "date": "2026-12-31",
@@ -18031,6 +18067,28 @@
    "last_seen": "2026-12-14",
    "source_keys": [
     "Offi:3397562-2027-01-02T18:30"
+   ]
+  },
+  {
+   "id": "27dc4287a66a",
+   "title": "Kollision Course + The Wealthy Hobos + Marie Lavezzi",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "venue": "Supersonic",
+   "genre": null,
+   "price": null,
+   "links": [
+    {
+     "source": "Dice",
+     "url": "https://dice.fm/event/6b2002a6cc56820001340d82"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Dice:6b2002a6cc56820001340d82"
    ]
   },
   {
@@ -19569,7 +19627,7 @@
    "title": "MAO & Friends",
    "date": "2027-01-07",
    "time": "19:30",
-   "venue": "Oratoire du Louvre",
+   "venue": "Salle Jean Dame",
    "genre": null,
    "price": "Gratuit",
    "links": [
@@ -20169,7 +20227,7 @@
    ]
   },
   {
-   "id": "59fcd46bd82cx",
+   "id": "59fcd46bd82c",
    "title": "Les 4 Saisons de Vivaldi, Ave Maria, Concerto de Mendelssohn",
    "date": "2027-01-08",
    "time": "20:00",
@@ -20486,6 +20544,28 @@
    ]
   },
   {
+   "id": "38cb965db9a0",
+   "title": "VIRAGE WINTER RAVE x GALOP GALOP",
+   "date": "2027-01-08",
+   "time": "23:00",
+   "venue": "Virage",
+   "genre": null,
+   "price": null,
+   "links": [
+    {
+     "source": "Dice",
+     "url": "https://dice.fm/event/6b16dcfc38a327000133b81d"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Dice:6b16dcfc38a327000133b81d"
+   ]
+  },
+  {
    "id": "fe1223573b32",
    "title": "JASS Session / Jam Jazz",
    "date": "2027-01-08",
@@ -20527,28 +20607,6 @@
    "last_seen": "2026-12-14",
    "source_keys": [
     "Dice:6b16ca8745e8810001e936e7"
-   ]
-  },
-  {
-   "id": "38cb965db9a0",
-   "title": "VIRAGE WINTER RAVE x GALOP GALOP",
-   "date": "2027-01-08",
-   "time": "23:30",
-   "venue": "Virage",
-   "genre": null,
-   "price": null,
-   "links": [
-    {
-     "source": "Dice",
-     "url": "https://dice.fm/event/6b16dcfc38a327000133b81d"
-    }
-   ],
-   "artists": [],
-   "first_seen": "2026-12-14",
-   "baseline": false,
-   "last_seen": "2026-12-14",
-   "source_keys": [
-    "Dice:6b16dcfc38a327000133b81d"
    ]
   },
   {
@@ -21322,6 +21380,28 @@
    "last_seen": "2026-12-14",
    "source_keys": [
     "Dice:6b0f06c0452fc0000191c944"
+   ]
+  },
+  {
+   "id": "d5c892154c2a",
+   "title": "Winter Rave x Halfpipe Records",
+   "date": "2027-01-09",
+   "time": "23:00",
+   "venue": "Virage",
+   "genre": null,
+   "price": null,
+   "links": [
+    {
+     "source": "Dice",
+     "url": "https://dice.fm/event/6b2009554a50510001f81967"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Dice:6b2009554a50510001f81967"
    ]
   },
   {
@@ -23318,7 +23398,7 @@
   },
   {
    "id": "749adb9b7cdd",
-   "title": "LA CH!CK: IT'S BRITNEY BITCH",
+   "title": "LA CH!CK: BRITNEY PARTY - WORK BITCH",
    "date": "2027-01-14",
    "time": "23:30",
    "venue": "Badaboum",
@@ -24297,6 +24377,28 @@
    "last_seen": "2026-12-14",
    "source_keys": [
     "Que faire à Paris:128869"
+   ]
+  },
+  {
+   "id": "85d7a4ec220d",
+   "title": "Audition-Concert au centre socioculturel Cerise",
+   "date": "2027-01-16",
+   "time": "15:30",
+   "venue": "CENTRE CERISE",
+   "genre": null,
+   "price": "Gratuit",
+   "links": [
+    {
+     "source": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/audition-concert-au-centre-socioculturel-cerise-129407"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Que faire à Paris:129407"
    ]
   },
   {
@@ -31089,7 +31191,29 @@
    ]
   },
   {
-   "id": "d8845066b944x",
+   "id": "f10178de7cb4",
+   "title": "Lux æterna : ombre et lumière du baroque italien",
+   "date": "2027-01-26",
+   "time": "20:30",
+   "venue": "Cathédrale Notre-Dame de Paris",
+   "genre": "Baroque, Classique",
+   "price": null,
+   "links": [
+    {
+     "source": "Offi",
+     "url": "https://www.offi.fr/concerts/cathedrale-notre-dame-2852/lux-aeterna-ombre-et-lumiere-du-baroque-italien-3316440.html"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-10-07",
+   "baseline": true,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Offi:3316440-2027-01-26T20:30"
+   ]
+  },
+  {
+   "id": "f7890774d6a4",
    "title": "ONE NIGHT OF QUEEN",
    "date": "2027-01-26",
    "time": "20:30",
@@ -31115,29 +31239,7 @@
    ]
   },
   {
-   "id": "f10178de7cb4",
-   "title": "Lux æterna : ombre et lumière du baroque italien",
-   "date": "2027-01-26",
-   "time": "20:30",
-   "venue": "Cathédrale Notre-Dame de Paris",
-   "genre": "Baroque, Classique",
-   "price": null,
-   "links": [
-    {
-     "source": "Offi",
-     "url": "https://www.offi.fr/concerts/cathedrale-notre-dame-2852/lux-aeterna-ombre-et-lumiere-du-baroque-italien-3316440.html"
-    }
-   ],
-   "artists": [],
-   "first_seen": "2026-10-07",
-   "baseline": true,
-   "last_seen": "2026-12-14",
-   "source_keys": [
-    "Offi:3316440-2027-01-26T20:30"
-   ]
-  },
-  {
-   "id": "f7890774d6a4",
+   "id": "f7890774d6a4x",
    "title": "Gagnez des entrées pour le spectacle « One Night of Queen -Wembley 86 »",
    "date": "2027-01-26",
    "time": "20:30",
@@ -31989,6 +32091,28 @@
    "last_seen": "2026-12-14",
    "source_keys": [
     "Que faire à Paris:128988"
+   ]
+  },
+  {
+   "id": "c6748784b9c5",
+   "title": "Concert des ateliers vocaux",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "venue": "Mairie de Paris Centre",
+   "genre": null,
+   "price": "Gratuit",
+   "links": [
+    {
+     "source": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/concert-des-ateliers-vocaux-129439"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Que faire à Paris:129439"
    ]
   },
   {
@@ -38798,6 +38922,28 @@
    ]
   },
   {
+   "id": "78a4301dcfe5",
+   "title": "FROM SALEM (RELEASE PARTY) + NAMURA + PINK's WIFE",
+   "date": "2027-02-08",
+   "time": "19:30",
+   "venue": "Le Chinois",
+   "genre": null,
+   "price": null,
+   "links": [
+    {
+     "source": "Dice",
+     "url": "https://dice.fm/event/6b1bfce0bd03500001edbd59"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Dice:6b1bfce0bd03500001edbd59"
+   ]
+  },
+  {
    "id": "65ef7c35153b",
    "title": "SOFIA CAMARA",
    "date": "2027-02-08",
@@ -45522,6 +45668,10 @@
     {
      "source": "Ticketmaster",
      "url": "https://www.ticketmaster.fr/fr/manifestation/quinn-oulton-billet/idmanif/674137/idseance/4430721"
+    },
+    {
+     "source": "Dice",
+     "url": "https://dice.fm/event/6abf79278e43350001c452fa"
     }
    ],
    "artists": [
@@ -46158,10 +46308,10 @@
      "url": "https://dice.fm/event/6af33024769a1800017dd009"
     }
    ],
-   "artists": null,
+   "artists": [],
    "first_seen": "2026-12-07",
    "baseline": false,
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "source_keys": [
     "Dice:6af33024769a1800017dd009"
    ]
@@ -48449,6 +48599,28 @@
    "last_seen": "2026-12-14",
    "source_keys": [
     "Offi:3332012-2027-03-04T20:00"
+   ]
+  },
+  {
+   "id": "17d87c3191f9",
+   "title": "MAMAMA",
+   "date": "2027-03-04",
+   "time": "20:00",
+   "venue": "Point Ephémère",
+   "genre": null,
+   "price": null,
+   "links": [
+    {
+     "source": "Dice",
+     "url": "https://dice.fm/event/6aaabbf94ecd19000199d9c5"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Dice:6aaabbf94ecd19000199d9c5"
    ]
   },
   {
@@ -55199,16 +55371,12 @@
    "date": "2027-03-17",
    "time": "20:00",
    "venue": "CASINO DE PARIS",
-   "genre": "Folk, Pop / Rock",
+   "genre": "Rock",
    "price": null,
    "links": [
     {
      "source": "Ticketmaster",
      "url": "https://www.ticketmaster.fr/fr/manifestation/passenger-billet/idmanif/682473/idseance/4485881"
-    },
-    {
-     "source": "Offi",
-     "url": "https://www.offi.fr/concerts/casino-de-paris-1638/passenger-3333129.html"
     }
    ],
    "artists": [
@@ -66615,7 +66783,7 @@
    "date": "2027-04-17",
    "time": "15:00",
    "venue": "Le Grand Rex",
-   "genre": "Musique symphonique, Contemporain / Expérimental",
+   "genre": "Music",
    "price": null,
    "links": [
     {
@@ -66625,10 +66793,6 @@
     {
      "source": "Ticketmaster",
      "url": "https://www.ticketmaster.fr/fr/manifestation/hans-zimmer-odyssees-symphoniques-billet/idmanif/681324/idseance/4477673"
-    },
-    {
-     "source": "Offi",
-     "url": "https://www.offi.fr/concerts/le-rex-3071/hans-zimmer-odyssees-symphoniques-3225881.html"
     }
    ],
    "artists": [],
@@ -70818,6 +70982,10 @@
     {
      "source": "Ticketmaster",
      "url": "https://www.ticketmaster.fr/fr/manifestation/chance-the-rapper-billet/idmanif/668277/idseance/4387682"
+    },
+    {
+     "source": "Dice",
+     "url": "https://dice.fm/event/6b1fee5937be550001da3ebd"
     }
    ],
    "artists": [
@@ -70827,6 +70995,7 @@
    "baseline": false,
    "last_seen": "2026-12-14",
    "source_keys": [
+    "Dice:6b1fee5937be550001da3ebd",
     "Ticketmaster:ZkyMmBwZ1A73ejp",
     "Ticketmaster:ZkyMmBwZ1A7C6Qe"
    ]
@@ -88342,6 +88511,28 @@
    "last_seen": "2026-12-14",
    "source_keys": [
     "Ticketmaster:ZkyMmBwZ1A7oeOa"
+   ]
+  },
+  {
+   "id": "adcf58a917e0",
+   "title": "Bleu nuage",
+   "date": "2027-10-08",
+   "time": "20:00",
+   "venue": "La Cigale",
+   "genre": null,
+   "price": null,
+   "links": [
+    {
+     "source": "Dice",
+     "url": "https://dice.fm/event/6b1fd4aa661bc5000196e35a"
+    }
+   ],
+   "artists": [],
+   "first_seen": "2026-12-14",
+   "baseline": false,
+   "last_seen": "2026-12-14",
+   "source_keys": [
+    "Dice:6b1fd4aa661bc5000196e35a"
    ]
   },
   {
