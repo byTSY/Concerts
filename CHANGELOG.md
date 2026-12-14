@@ -14,6 +14,27 @@ Revenir à une version antérieure :
 3. base D1 : les migrations ne s'annulent pas seules ; chaque entrée indique la commande inverse
    quand une migration est ajoutée.
 
+## 1.17.0 (14 décembre 2026)
+
+Garde-fou des grandes sources, après la panne d'Offi du 7 décembre 2026 (page vide rendue à la
+lecture automatique : 0 concert au lieu de c. 2 850, site passé de 4 494 à 2 306 concerts).
+- Ticketmaster, Que faire à Paris, Offi, Dice : volume de la dernière lecture normale gardé dans
+  `data/cache/source_health.json` (valeurs de départ : lectures du 30 novembre pour Offi, du
+  7 décembre pour les autres).
+- Une source qui rend moins de 30 % de ce volume est considérée en panne : ses concerts à venir de
+  la dernière lecture normale sont repris de `data/concerts.json` et passent par le dédoublonnage
+  comme une lecture ordinaire (`src/sourceguard.py`). État de la source : « source en panne : N
+  repris de la lecture du … ».
+- E-mail à l'admin à chaque traitement en panne (« Source en panne : X »). Après 42 jours, la
+  reprise s'arrête, le nouveau volume devient le volume normal et l'admin est prévenu
+  (« Source toujours en panne : X »).
+- Concert déjà vu cette semaine par une autre source : pas repris (évite les doublons
+  Ticketmaster + Offi). Limite connue : un concert annulé pendant la panne reste affiché.
+- Base des concerts : les artistes de chaque concert sont désormais gardés (`artists`), pour
+  qu'un concert repris reste reconnu dans la liste des membres.
+- Offi : une première page sans fiche est désormais signalée dans le journal du traitement.
+- Pas de migration.
+
 ## 1.16.0 (29 octobre 2026)
 
 Ajouter un concert à son agenda.
