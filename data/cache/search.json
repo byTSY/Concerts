@@ -51277,5 +51277,48 @@
   "link": "https://www.deezer.com/artist/459578",
   "picture": "https://cdn-images.dzcdn.net/images/artist/1a0b6421b2a4d21997b26aed308a4612/250x250-000000-80-0-0.jpg",
   "fans": 223997
+ },
+ "monster hunter orchestra concert": null,
+ "mabel": {
+  "id": "103103",
+  "name": "Mabel",
+  "link": "https://www.deezer.com/artist/103103",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/190bf7450fc19fda4c939737ab060df7/250x250-000000-80-0-0.jpg",
+  "fans": 371148
+ },
+ "noze": {
+  "id": "13826",
+  "name": "Nôze",
+  "link": "https://www.deezer.com/artist/13826",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/203eb4b295100b871121fc5c56054ebb/250x250-000000-80-0-0.jpg",
+  "fans": 14157
+ },
+ "ten fe": {
+  "id": "8534740",
+  "name": "Ten Fé",
+  "link": "https://www.deezer.com/artist/8534740",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/ba14f8b5c041483f6b337ce6d9ed07ed/250x250-000000-80-0-0.jpg",
+  "fans": 2324
+ },
+ "amr diab": {
+  "id": "99345",
+  "name": "Amr Diab",
+  "link": "https://www.deezer.com/artist/99345",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/04381e254ff4ad4c43ac62d7483fea0f/250x250-000000-80-0-0.jpg",
+  "fans": 1713783
+ },
+ "krupa": {
+  "id": "4629781",
+  "name": "Krupa",
+  "link": "https://www.deezer.com/artist/4629781",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/ae382f1f7393cc53eb74f2d470b5e5ae/250x250-000000-80-0-0.jpg",
+  "fans": 23
+ },
+ "alizee": {
+  "id": "6714",
+  "name": "Alizée",
+  "link": "https://www.deezer.com/artist/6714",
+  "picture": "https://cdn-images.dzcdn.net/images/artist/57fb369b7a38c075379f21c7d3edff9f/250x250-000000-80-0-0.jpg",
+  "fans": 215840
  }
 }
